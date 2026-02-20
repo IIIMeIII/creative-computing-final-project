@@ -6,7 +6,6 @@ using UnityEngine.Tilemaps;
 public class SaveHandler : MonoBehaviour {
     Dictionary<string, Tilemap> tilemaps = new Dictionary<string, Tilemap>();
 
-    //[SerializeField] BoundsInt bounds; // the border of the saved tilemap
     // will be used to store the saved tilemap in a file
     [SerializeField] string filename = "tilemapData.json";
 
@@ -51,8 +50,9 @@ public class SaveHandler : MonoBehaviour {
             // add tilemap data object to list
             data.Add(mapData); 
         }
-        // save tilemap in a JSON format
+        // save tilemap in a JSON format using FileHandler class
         FileHandler.SaveToJSONFile<TilemapData>(data, filename);
+        Debug.Log("Level saved successfully: " + filename);
     }
 
     public void Load() {

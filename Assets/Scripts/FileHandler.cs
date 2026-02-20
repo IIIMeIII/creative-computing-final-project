@@ -25,8 +25,10 @@ public static class FileHandler {
     }
 
     private static string GetFilePath(string filename) {
-        // retutn full file path including the filename
-        return Application.persistentDataPath + "/" + filename;
+        // return full file path including the filename
+        string filepath = Application.dataPath + "/" + filename;
+        Debug.Log(filepath);
+        return filepath;
     }
 
     private static void WriteFile(string filePath, string content) {
