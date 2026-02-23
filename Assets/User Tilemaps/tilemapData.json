@@ -1,1 +1,1310 @@
-{"Items":[{"key":"PreviewMap","tiles":[{"tileBase":{"instanceID":49660},"tilePos":{"x":12,"y":-4,"z":0}},{"tileBase":{"instanceID":49092},"tilePos":{"x":1560,"y":839,"z":0}},{"tileBase":{"instanceID":49092},"tilePos":{"x":1561,"y":839,"z":0}},{"tileBase":{"instanceID":49092},"tilePos":{"x":1562,"y":839,"z":0}},{"tileBase":{"instanceID":49092},"tilePos":{"x":1563,"y":839,"z":0}},{"tileBase":{"instanceID":49092},"tilePos":{"x":1563,"y":840,"z":0}},{"tileBase":{"instanceID":49092},"tilePos":{"x":1563,"y":841,"z":0}},{"tileBase":{"instanceID":49092},"tilePos":{"x":1563,"y":842,"z":0}}]},{"key":"DefaultMap","tiles":[]},{"key":"Platform","tiles":[{"tileBase":{"instanceID":49660},"tilePos":{"x":0,"y":1,"z":0}},{"tileBase":{"instanceID":49660},"tilePos":{"x":1,"y":1,"z":0}},{"tileBase":{"instanceID":49660},"tilePos":{"x":2,"y":1,"z":0}},{"tileBase":{"instanceID":49660},"tilePos":{"x":3,"y":1,"z":0}},{"tileBase":{"instanceID":49660},"tilePos":{"x":4,"y":1,"z":0}},{"tileBase":{"instanceID":49660},"tilePos":{"x":5,"y":1,"z":0}}]},{"key":"Obstacle","tiles":[]},{"key":"Non-EditableSurface","tiles":[{"tileBase":{"instanceID":50496},"tilePos":{"x":-8,"y":-8,"z":0}},{"tileBase":{"instanceID":49132},"tilePos":{"x":-8,"y":-7,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":-6,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":-5,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":-4,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":-3,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":-2,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":-1,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":0,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":1,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":2,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":3,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":4,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":5,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":6,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":7,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":8,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":9,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":10,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":11,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":12,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":13,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":14,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":15,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":-8,"y":16,"z":0}},{"tileBase":{"instanceID":50554},"tilePos":{"x":-8,"y":17,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-7,"y":-8,"z":0}},{"tileBase":{"instanceID":49484},"tilePos":{"x":-7,"y":-7,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":-6,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":-5,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":-4,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":-3,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":-2,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":-1,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":0,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":1,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":2,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":3,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":4,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":5,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":6,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":7,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":8,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":9,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":10,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":11,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":12,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":13,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":14,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":15,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":-7,"y":16,"z":0}},{"tileBase":{"instanceID":50784},"tilePos":{"x":-7,"y":17,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-6,"y":-8,"z":0}},{"tileBase":{"instanceID":50600},"tilePos":{"x":-6,"y":-7,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":-6,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":-5,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":-4,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":-3,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":-2,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":-1,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":0,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":1,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":2,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":3,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":4,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":5,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":6,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":7,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":8,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":9,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":10,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":11,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":12,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":13,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":14,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":15,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":-6,"y":16,"z":0}},{"tileBase":{"instanceID":49432},"tilePos":{"x":-6,"y":17,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-5,"y":-8,"z":0}},{"tileBase":{"instanceID":50030},"tilePos":{"x":-5,"y":-7,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":-5,"y":-6,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":-5,"y":-5,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":-5,"y":-4,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":-5,"y":-3,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":-5,"y":-2,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":-5,"y":-1,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":-5,"y":0,"z":0}},{"tileBase":{"instanceID":50496},"tilePos":{"x":-5,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-4,"y":-8,"z":0}},{"tileBase":{"instanceID":50548},"tilePos":{"x":-4,"y":-7,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-4,"y":-6,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-4,"y":-5,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-4,"y":-4,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-4,"y":-3,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-4,"y":-2,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-4,"y":-1,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-4,"y":0,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-4,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-3,"y":-8,"z":0}},{"tileBase":{"instanceID":50548},"tilePos":{"x":-3,"y":-7,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-3,"y":-6,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-3,"y":-5,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-3,"y":-4,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-3,"y":-3,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-3,"y":-2,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-3,"y":-1,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-3,"y":0,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-3,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-2,"y":-8,"z":0}},{"tileBase":{"instanceID":50548},"tilePos":{"x":-2,"y":-7,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-2,"y":-6,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-2,"y":-5,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-2,"y":-4,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-2,"y":-3,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-2,"y":-2,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-2,"y":-1,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":-2,"y":0,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-2,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":-1,"y":-8,"z":0}},{"tileBase":{"instanceID":49604},"tilePos":{"x":-1,"y":-7,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":-1,"y":-6,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":-1,"y":-5,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":-1,"y":-4,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":-1,"y":-3,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":-1,"y":-2,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":-1,"y":-1,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":-1,"y":0,"z":0}},{"tileBase":{"instanceID":49510},"tilePos":{"x":-1,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":0,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":1,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":2,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":3,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":4,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":5,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":6,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":7,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":8,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":9,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":10,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":11,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":12,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":13,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":14,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":15,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":16,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":17,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":18,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":19,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":20,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":21,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":22,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":23,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":24,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":25,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":26,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":27,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":28,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":29,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":30,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":31,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":32,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":33,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":34,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":35,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":36,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":37,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":38,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":39,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":40,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":41,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":42,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":43,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":44,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":45,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":46,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":47,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":48,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":49,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":50,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":51,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":52,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":53,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":54,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":55,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":56,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":57,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":58,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":59,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":60,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":61,"y":-8,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":62,"y":-8,"z":0}},{"tileBase":{"instanceID":50030},"tilePos":{"x":62,"y":-7,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":62,"y":-6,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":62,"y":-5,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":62,"y":-4,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":62,"y":-3,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":62,"y":-2,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":62,"y":-1,"z":0}},{"tileBase":{"instanceID":50414},"tilePos":{"x":62,"y":0,"z":0}},{"tileBase":{"instanceID":50496},"tilePos":{"x":62,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":63,"y":-8,"z":0}},{"tileBase":{"instanceID":50548},"tilePos":{"x":63,"y":-7,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":63,"y":-6,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":63,"y":-5,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":63,"y":-4,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":63,"y":-3,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":63,"y":-2,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":63,"y":-1,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":63,"y":0,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":63,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":64,"y":-8,"z":0}},{"tileBase":{"instanceID":50548},"tilePos":{"x":64,"y":-7,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":64,"y":-6,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":64,"y":-5,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":64,"y":-4,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":64,"y":-3,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":64,"y":-2,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":64,"y":-1,"z":0}},{"tileBase":{"instanceID":49120},"tilePos":{"x":64,"y":0,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":64,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":65,"y":-8,"z":0}},{"tileBase":{"instanceID":49604},"tilePos":{"x":65,"y":-7,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":65,"y":-6,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":65,"y":-5,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":65,"y":-4,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":65,"y":-3,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":65,"y":-2,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":65,"y":-1,"z":0}},{"tileBase":{"instanceID":49060},"tilePos":{"x":65,"y":0,"z":0}},{"tileBase":{"instanceID":49510},"tilePos":{"x":65,"y":1,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":66,"y":-8,"z":0}},{"tileBase":{"instanceID":49132},"tilePos":{"x":66,"y":-7,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":-6,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":-5,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":-4,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":-3,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":-2,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":-1,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":0,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":1,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":2,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":3,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":4,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":5,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":6,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":7,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":8,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":9,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":10,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":11,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":12,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":13,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":14,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":15,"z":0}},{"tileBase":{"instanceID":50526},"tilePos":{"x":66,"y":16,"z":0}},{"tileBase":{"instanceID":50554},"tilePos":{"x":66,"y":17,"z":0}},{"tileBase":{"instanceID":50680},"tilePos":{"x":67,"y":-8,"z":0}},{"tileBase":{"instanceID":49484},"tilePos":{"x":67,"y":-7,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":-6,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":-5,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":-4,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":-3,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":-2,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":-1,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":0,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":1,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":2,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":3,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":4,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":5,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":6,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":7,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":8,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":9,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":10,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":11,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":12,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":13,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":14,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":15,"z":0}},{"tileBase":{"instanceID":50358},"tilePos":{"x":67,"y":16,"z":0}},{"tileBase":{"instanceID":50784},"tilePos":{"x":67,"y":17,"z":0}},{"tileBase":{"instanceID":49510},"tilePos":{"x":68,"y":-8,"z":0}},{"tileBase":{"instanceID":50600},"tilePos":{"x":68,"y":-7,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":-6,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":-5,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":-4,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":-3,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":-2,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":-1,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":0,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":1,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":2,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":3,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":4,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":5,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":6,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":7,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":8,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":9,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":10,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":11,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":12,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":13,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":14,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":15,"z":0}},{"tileBase":{"instanceID":50648},"tilePos":{"x":68,"y":16,"z":0}},{"tileBase":{"instanceID":49432},"tilePos":{"x":68,"y":17,"z":0}}]},{"key":"Wall","tiles":[]}]}
+{
+  "Items": [
+    {
+      "key": "PreviewMap",
+      "tiles": [
+        {
+          "tileBase": { "instanceID": 49660 },
+          "tilePos": { "x": 12, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49092 },
+          "tilePos": { "x": 1560, "y": 839, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49092 },
+          "tilePos": { "x": 1561, "y": 839, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49092 },
+          "tilePos": { "x": 1562, "y": 839, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49092 },
+          "tilePos": { "x": 1563, "y": 839, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49092 },
+          "tilePos": { "x": 1563, "y": 840, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49092 },
+          "tilePos": { "x": 1563, "y": 841, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49092 },
+          "tilePos": { "x": 1563, "y": 842, "z": 0 }
+        }
+      ]
+    },
+    { "key": "DefaultMap", "tiles": [] },
+    {
+      "key": "Platform",
+      "tiles": [
+        {
+          "tileBase": { "instanceID": 49660 },
+          "tilePos": { "x": 0, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49660 },
+          "tilePos": { "x": 1, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49660 },
+          "tilePos": { "x": 2, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49660 },
+          "tilePos": { "x": 3, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49660 },
+          "tilePos": { "x": 4, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49660 },
+          "tilePos": { "x": 5, "y": 1, "z": 0 }
+        }
+      ]
+    },
+    { "key": "Obstacle", "tiles": [] },
+    {
+      "key": "Non-EditableSurface",
+      "tiles": [
+        {
+          "tileBase": { "instanceID": 50496 },
+          "tilePos": { "x": -8, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49132 },
+          "tilePos": { "x": -8, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 9, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 10, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 11, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 12, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 13, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 14, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 15, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": -8, "y": 16, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50554 },
+          "tilePos": { "x": -8, "y": 17, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -7, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49484 },
+          "tilePos": { "x": -7, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 9, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 10, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 11, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 12, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 13, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 14, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 15, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": -7, "y": 16, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50784 },
+          "tilePos": { "x": -7, "y": 17, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -6, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50600 },
+          "tilePos": { "x": -6, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 9, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 10, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 11, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 12, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 13, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 14, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 15, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": -6, "y": 16, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49432 },
+          "tilePos": { "x": -6, "y": 17, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -5, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50030 },
+          "tilePos": { "x": -5, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": -5, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": -5, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": -5, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": -5, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": -5, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": -5, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": -5, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50496 },
+          "tilePos": { "x": -5, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -4, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50548 },
+          "tilePos": { "x": -4, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -4, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -4, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -4, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -4, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -4, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -4, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -4, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -4, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -3, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50548 },
+          "tilePos": { "x": -3, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -3, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -3, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -3, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -3, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -3, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -3, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -3, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -3, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -2, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50548 },
+          "tilePos": { "x": -2, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -2, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -2, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -2, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -2, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -2, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -2, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": -2, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -2, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": -1, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49604 },
+          "tilePos": { "x": -1, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": -1, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": -1, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": -1, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": -1, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": -1, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": -1, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": -1, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49510 },
+          "tilePos": { "x": -1, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 0, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 1, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 2, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 3, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 4, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 5, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 6, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 7, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 8, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 9, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 10, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 11, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 12, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 13, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 14, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 15, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 16, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 17, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 18, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 19, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 20, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 21, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 22, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 23, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 24, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 25, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 26, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 27, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 28, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 29, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 30, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 31, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 32, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 33, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 34, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 35, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 36, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 37, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 38, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 39, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 40, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 41, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 42, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 43, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 44, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 45, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 46, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 47, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 48, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 49, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 50, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 51, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 52, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 53, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 54, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 55, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 56, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 57, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 58, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 59, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 60, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 61, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 62, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50030 },
+          "tilePos": { "x": 62, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": 62, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": 62, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": 62, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": 62, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": 62, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": 62, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50414 },
+          "tilePos": { "x": 62, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50496 },
+          "tilePos": { "x": 62, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 63, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50548 },
+          "tilePos": { "x": 63, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 63, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 63, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 63, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 63, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 63, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 63, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 63, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 63, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 64, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50548 },
+          "tilePos": { "x": 64, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 64, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 64, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 64, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 64, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 64, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 64, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49120 },
+          "tilePos": { "x": 64, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 64, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 65, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49604 },
+          "tilePos": { "x": 65, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": 65, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": 65, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": 65, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": 65, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": 65, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": 65, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49060 },
+          "tilePos": { "x": 65, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49510 },
+          "tilePos": { "x": 65, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 66, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49132 },
+          "tilePos": { "x": 66, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 9, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 10, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 11, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 12, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 13, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 14, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 15, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50526 },
+          "tilePos": { "x": 66, "y": 16, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50554 },
+          "tilePos": { "x": 66, "y": 17, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50680 },
+          "tilePos": { "x": 67, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49484 },
+          "tilePos": { "x": 67, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 9, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 10, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 11, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 12, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 13, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 14, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 15, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50358 },
+          "tilePos": { "x": 67, "y": 16, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50784 },
+          "tilePos": { "x": 67, "y": 17, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49510 },
+          "tilePos": { "x": 68, "y": -8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50600 },
+          "tilePos": { "x": 68, "y": -7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": -6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": -5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": -4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": -3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": -2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": -1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 0, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 1, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 2, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 3, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 4, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 5, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 6, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 7, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 8, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 9, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 10, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 11, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 12, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 13, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 14, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 15, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 50648 },
+          "tilePos": { "x": 68, "y": 16, "z": 0 }
+        },
+        {
+          "tileBase": { "instanceID": 49432 },
+          "tilePos": { "x": 68, "y": 17, "z": 0 }
+        }
+      ]
+    },
+    { "key": "Wall", "tiles": [] }
+  ]
+}

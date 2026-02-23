@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Flame
   m_EditorClassIdentifier: Assembly-CSharp::BuildingObjectBase
   category: {fileID: 11400000, guid: 0bb2648204925c74592552134b7578f8, type: 2}
-  tileBase: {fileID: 11400000, guid: 20ea54161ec546b4581bfc24f172d303, type: 2}
+  tileBase: {fileID: 11400000, guid: bd7b51b9d6b14d846be49db1c890bdcb, type: 2}

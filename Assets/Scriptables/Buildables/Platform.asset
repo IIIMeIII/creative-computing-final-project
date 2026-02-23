@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Platform
   m_EditorClassIdentifier: Assembly-CSharp::BuildingObjectBase
   category: {fileID: 11400000, guid: 97242ec3fbf3a5f4b99b9503044f3494, type: 2}
-  tileBase: {fileID: 11400000, guid: 695f1738c54c0c94fb04e9e5ef35fb48, type: 2}
+  tileBase: {fileID: 11400000, guid: d234f42fcc0aa474b98d2d67d3413667, type: 2}

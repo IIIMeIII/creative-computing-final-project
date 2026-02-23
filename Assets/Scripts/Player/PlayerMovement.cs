@@ -2,20 +2,20 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour {
-    public Rigidbody2D rb2D;
+    [SerializeField] Rigidbody2D rb2D;
     [Header("Movement")]
-    public float moveSpeed = 5.0f;
+    [SerializeField] float moveSpeed = 5.0f;
     float horizontalMovement;
 
     [Header("Jumping")]
-    public float jumpHeight = 5f;
-    public int maxJumps = 2;
+    [SerializeField] float jumpHeight = 5f;
+    [SerializeField] int maxJumps = 2;
     int jumpsRemaining;
 
     [Header("GroundCheck")]
-    public Transform groundCheckPos; // used to get coordinates
-    public Vector2 groundCheckSize = new Vector2(0.5f, 0.5f);
-    public LayerMask groundLayer;   // used to check if the player is touching anything labled as ground
+    [SerializeField] Transform groundCheckPos; // used to get coordinates
+    [SerializeField] Vector2 groundCheckSize = new Vector2(0.5f, 0.5f);
+    [SerializeField] LayerMask groundLayer;   // used to check if the player is touching anything labled as ground
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {

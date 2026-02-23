@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Spike
   m_EditorClassIdentifier: Assembly-CSharp::BuildingObjectBase
   category: {fileID: 11400000, guid: 0bb2648204925c74592552134b7578f8, type: 2}
-  tileBase: {fileID: 11400000, guid: cc7520b8eb636ce47990d508921ff32b, type: 2}
+  tileBase: {fileID: 11400000, guid: 354f13715e8c1f9448bfaabb3e77e180, type: 2}
