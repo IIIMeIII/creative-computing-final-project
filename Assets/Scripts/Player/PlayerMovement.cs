@@ -1,3 +1,4 @@
+using System.Diagnostics.CodeAnalysis;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -12,6 +13,11 @@ public class PlayerMovement : MonoBehaviour {
     [SerializeField] int maxJumps = 2;
     int jumpsRemaining;
 
+    [Header("Gravity")]
+    [SerializeField] float baseGravity = 2f;
+    [SerializeField] float maxFallSpeed = 5f;
+    [SerializeField] float FallSpeedMultiplier = 1.5f;
+
     [Header("GroundCheck")]
     [SerializeField] Transform groundCheckPos; // used to get coordinates
     [SerializeField] Vector2 groundCheckSize = new Vector2(0.5f, 0.5f);
@@ -23,6 +29,21 @@ public class PlayerMovement : MonoBehaviour {
         rb2D = GetComponent<Rigidbody2D>();
     }
 
+    private void Gravity() {
+        // when the player jumps
+        if(rb2D.linearVelocity.y < 0) {
+            // player falls at an increasing rate
+            rb2D.gravityScale = baseGravity * FallSpeedMultiplier;
+            // cap fall speed
+            Vector2 newVelocity = new Vector2(rb2D.linearVelocity.x, Mathf.Max(rb2D.linearVelocity.y, -maxFallSpeed));
+            rb2D.linearVelocity = newVelocity;
+        }
+        else {
+            // reset gravity 
+            rb2D.gravityScale = baseGravity;
+        }
+    }
+
     // Update is called once per frame
     void Update() {
         //maintain vertical velocity while changing horizontal 
@@ -30,6 +51,7 @@ public class PlayerMovement : MonoBehaviour {
         rb2D.linearVelocity = newVelocity;
 
         GroundCheck();
+        Gravity();
         Debug.Log(jumpsRemaining);
 
     }
