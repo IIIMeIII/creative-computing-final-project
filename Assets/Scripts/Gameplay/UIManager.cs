@@ -2,15 +2,17 @@ using UnityEngine;
 
 public class UIManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
+    [SerializeField] GameObject pauseUI;
+    public void OnPausePress() {
+        pauseUI.SetActive(true);
+        Debug.Log("Paused");
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+    public void OnResumePressed() {
+        pauseUI.SetActive(false);
+    }
+
+    public void OnBTMPressed() {
+        Debug.Log("will go back to menu");
     }
 }

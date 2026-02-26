@@ -5,6 +5,7 @@ public class Collector : MonoBehaviour {
         Item coin = collision.GetComponent<Item>();
         if(coin != null) {
             coin.Collect();
+            ScoreManager.instance.AddPoint();
         }
     }
 }
