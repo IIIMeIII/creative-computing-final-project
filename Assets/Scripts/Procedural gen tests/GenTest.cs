@@ -1,11 +1,14 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class GenTest : MonoBehaviour {
     [SerializeField] int levelWidth;
     [Range(0, 100)]
     [SerializeField] float noiseValue, smoothness;
+    [SerializeField] int spikeThreshold;
 
-    [SerializeField] GameObject dirtTile, grassTile;
+    [SerializeField] List<GameObject> allTiles;
+    [SerializeField] GameObject dirtTile, grassTile, spikeTile;
     [SerializeField] Transform parent;
     float seedValue;
 
@@ -27,8 +30,17 @@ public class GenTest : MonoBehaviour {
             for(int y = 0; y < levelHeight; y++) {
                 spawnObject(dirtTile, x, y);
             }
+
+            Debug.Log("Current noise value" + levelHeight);
             spawnObject(grassTile, x, levelHeight);
+            if(levelHeight > spikeThreshold) {
+                spawnObject(spikeTile, x, levelHeight + 1);
+            }
         }
+    }
+
+    void InitialiseTiles(GameObject inTile) {
+        allTiles.Add(inTile);
     }
 
     void spawnObject(GameObject obj, int width, int height) {

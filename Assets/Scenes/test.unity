@@ -468,7 +468,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1159414858}
-  - component: {fileID: 1159414857}
   - component: {fileID: 1159414859}
   m_Layer: 0
   m_Name: Manager
@@ -477,24 +476,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1159414857
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1159414856}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3aea14047a510c6449dd87ccf089807f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::test
-  dirt: {fileID: 1720533515600450162, guid: 54a935026c9ca4947b660409549fe155, type: 3}
-  spike: {fileID: 484152729329601255, guid: e45f7653d2d8f134aa44ae018102eca3, type: 3}
-  allTiles: []
-  levelLength: 100
-  heightValue: 10
-  smoothness: 20
 --- !u!4 &1159414858
 Transform:
   m_ObjectHideFlags: 0
@@ -523,10 +504,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GenTest
   levelWidth: 100
-  noiseValue: 9.4
+  noiseValue: 18.1
   smoothness: 25.2
+  spikeThreshold: 9
+  allTiles: []
   dirtTile: {fileID: 811403965030915091, guid: df9b7b9ce24667d4aa67218bb7ed596e, type: 3}
   grassTile: {fileID: 1720533515600450162, guid: 54a935026c9ca4947b660409549fe155, type: 3}
+  spikeTile: {fileID: 484152729329601255, guid: e45f7653d2d8f134aa44ae018102eca3, type: 3}
   parent: {fileID: 1452547086}
 --- !u!1 &1298469821
 GameObject:
@@ -961,7 +945,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1159414857}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: test, Assembly-CSharp
         m_MethodName: ClearTiles
         m_Mode: 1
