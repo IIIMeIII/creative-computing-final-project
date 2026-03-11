@@ -1021,8 +1021,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec4f68184a341f7408fc247ebfd75c1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GenerateLevel
-  testPrefab: {fileID: 909051185145763010, guid: be7e331df5c7bb040a4213cce2a1d8ed, type: 3}
-  player: {fileID: 1301310252}
 --- !u!1 &575148401
 GameObject:
   m_ObjectHideFlags: 0
@@ -1092,7 +1090,7 @@ MonoBehaviour:
   m_StreamingVersion: 20241001
   m_LegacyPriority: 0
   Target:
-    TrackingTarget: {fileID: 789871158}
+    TrackingTarget: {fileID: 0}
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
@@ -1372,11 +1370,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 646157869}
   m_CullTransparentMesh: 1
---- !u!4 &789871158 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5470901682193904554, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-  m_PrefabInstance: {fileID: 339417111}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &817344158
 GameObject:
   m_ObjectHideFlags: 0
@@ -1730,11 +1723,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1278810409}
   m_CullTransparentMesh: 1
---- !u!1 &1301310252 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8358756125935473647, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-  m_PrefabInstance: {fileID: 339417111}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1413426795
 GameObject:
   m_ObjectHideFlags: 0
