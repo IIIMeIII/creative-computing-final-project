@@ -51,7 +51,7 @@ public class Player : MonoBehaviour {
 
         GroundCheck();
         Gravity();
-        Debug.Log(jumpsRemaining);
+        //Debug.Log(jumpsRemaining);
 
     }
 

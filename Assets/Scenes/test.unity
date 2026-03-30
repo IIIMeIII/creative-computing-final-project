@@ -441,7 +441,7 @@ MonoBehaviour:
   levelIntensity: 15
   smoothness: 25.2
   minSpikeThreshold: 0.5
-  maxSpikeThreshold: 0.7
+  maxSpikeThreshold: 0.9
   allTiles: []
   dirtTile: {fileID: 811403965030915091, guid: df9b7b9ce24667d4aa67218bb7ed596e, type: 3}
   grassTile: {fileID: 1720533515600450162, guid: 54a935026c9ca4947b660409549fe155, type: 3}

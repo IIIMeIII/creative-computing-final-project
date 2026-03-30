@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Tilemaps;
 
 public class GenTest : MonoBehaviour {
     [SerializeField] int levelWidth;
@@ -14,20 +13,15 @@ public class GenTest : MonoBehaviour {
     [SerializeField] Transform parent;
 
     float seedValue;
-    float startZoneWidth;
-    //TilemapCollider2D startZoneCollider;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         seedValue = Random.Range(-100000000, 100000000);
 
-        //startZoneCollider = startZone.GetComponentInChildren<TilemapCollider2D>();
-        //startZoneWidth = startZoneCollider.bounds.size.y;
-        //Debug.Log("zone prefab bounds x: " + startZoneWidth);
-
         GenerateStartZone();
         Generate();
-        tileCheck(allTiles);
+        TileCheck(allTiles);
+        DrawTiles();
     }
 
     private void GenerateStartZone() {
@@ -35,50 +29,64 @@ public class GenTest : MonoBehaviour {
     }
 
     void Generate() {
-        for(int x = 16; x < levelWidth; x++) {
+        for(int i = 0; i < levelWidth; i++) {
             GameObject tileType;
-            // perlin noise used for height of ground
-            float noiseValue = Mathf.PerlinNoise(x / smoothness, seedValue);
-            int levelHeight = Mathf.RoundToInt(levelIntensity * noiseValue);
-        
-            for(int y = 0; y < levelHeight; y++) {
-                spawnObject(dirtTile, x + (int)startZoneWidth, y);
-            }
+            // noise value to determine the tile type
+            float noiseValue = Mathf.PerlinNoise(i / smoothness, seedValue);
 
-            //Debug.Log("Current noise value" + noiseValue);
-            spawnObject(grassTile, x, levelHeight);
-            tileType = grassTile;
-
+            // Debug.Log("Current noise value" + noiseValue);
             if(noiseValue > minSpikeThreshold && noiseValue < maxSpikeThreshold) {
                 tileType = spikeTile;
-                spawnObject(spikeTile, x, levelHeight + 1);
+            }
+            else {
+                tileType = grassTile;
             }
 
             InitialiseTiles(tileType);
         }
     }
 
+    void DrawTiles() {
+        for(int x = 0; x < allTiles.Count; x++) {
+            float noiseValue = Mathf.PerlinNoise(x / smoothness, seedValue);
+            int levelHeight = Mathf.RoundToInt(levelIntensity * noiseValue);
+
+            for(int y = 0; y < levelHeight; y++) {
+                SpawnObject(dirtTile, x, y);
+            }
+            SpawnObject(allTiles[x], x, levelHeight);
+
+        }
+    }
+    
     void InitialiseTiles(GameObject inTile) {
+        //Debug.Log(inTile.name);
         allTiles.Add(inTile);
     }
 
-    void tileCheck(List<GameObject> tiles) {
+    void TileCheck(List<GameObject> tiles) {
         int spikeCount = 0;
-        foreach(var tile in tiles) {
-            if(tile.name == "Spike") {
-                Debug.Log("current spike count: " + spikeCount);
+        for(int i = 0; i < allTiles.Count; i++) {
+            if(allTiles[ i ].name == "Spike") {
+                //Debug.Log("spike found");
                 spikeCount++;
             }
-
-            if(spikeCount > 3) {
-                Debug.Log("removing spike");
-                tiles.Remove(tile);
+            else {
+                //Debug.Log("grass found");
                 spikeCount = 0;
+                //Debug.Log("counter: " + spikeCount);
+            }
+
+            if(spikeCount > 4) {
+                //Debug.Log("replacing tile: " + allTiles[ i ] + "at index" + i);
+                allTiles[ i ] = grassTile;
+                spikeCount = 0;
+                //Debug.Log("counter: " + spikeCount);
             }
         }
     }
 
-    void spawnObject(GameObject obj, int width, int height) {
+    void SpawnObject(GameObject obj, int width, int height) {
         obj = Instantiate(obj, new Vector2(width, height), Quaternion.identity);
         obj.transform.parent = parent;
     }
