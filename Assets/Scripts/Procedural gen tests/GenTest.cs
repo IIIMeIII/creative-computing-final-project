@@ -2,17 +2,23 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class GenTest : MonoBehaviour {
+    [Header("Level Settings")]
     [SerializeField] int levelWidth;
     [Range(0, 100)]
     [SerializeField] float levelIntensity, smoothness;
     [SerializeField] float minSpikeThreshold;
     [SerializeField] float maxSpikeThreshold;
 
+    [Header("Required Objects")]
     [SerializeField] List<GameObject> allTiles;
+    [SerializeField] GameObject player;
     [SerializeField] GameObject dirtTile, grassTile, spikeTile, startZone;
     [SerializeField] Transform parent;
 
     float seedValue;
+    int currentChunk;
+    int maxChunks = 0;
+    bool hasGenerated = false; // flag if the next chunk has been generated
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
@@ -24,12 +30,59 @@ public class GenTest : MonoBehaviour {
         DrawTiles();
     }
 
-    private void GenerateStartZone() {
+    void Update() {
+        // x position of player
+        float playerPosX = player.GetComponent<Transform>().position.x;
+        // index of chunk the player is on
+        int playerChunkIndex = Mathf.FloorToInt(playerPosX / levelWidth);
+
+        // when the player enters the next chunk of generated terrain
+        if(playerChunkIndex != currentChunk) {
+            Debug.Log("player chunk index " + playerChunkIndex + "\n" + "current chunk index" + currentChunk);
+            // update current chunk index and reset generation flag
+            currentChunk = playerChunkIndex;
+            hasGenerated = false;
+        }
+
+        UpdateLevel(playerPosX);
+    }
+
+    void GenerateStartZone() {
         Instantiate(startZone);
     }
 
-    void Generate() {
-        for(int i = 0; i < levelWidth; i++) {
+    void UpdateLevel(float playerX) {
+        // check if this chunk hasn't been generated
+        if(!hasGenerated) {
+            int chunkStartX = currentChunk * levelWidth;
+            float halfwayPoint = chunkStartX + (levelWidth / 2);
+
+            //Debug.Log("x position of current chunk" + chunkStartX + 
+            //            " \n" + 
+            //            "halfway point of chunk" + halfwayPoint);
+
+            // when player reaches halfway through the chunk
+            if(playerX >= halfwayPoint) {
+                int nextChunk = currentChunk + 1;
+
+                if(nextChunk > maxChunks) {
+                    Generate(nextChunk);
+                    TileCheck(allTiles);
+                    DrawTiles();
+
+                    maxChunks = nextChunk;
+                    //Debug.Log("most chunks generated" + maxChunks);
+                    // stop generation
+                    hasGenerated = true;
+                }
+            }
+        }
+    }
+
+    void Generate(int chunkNum = 0) {
+        int startX = chunkNum * levelWidth;
+
+        for(int i = startX; i < startX + levelWidth; i++) {
             GameObject tileType;
             // noise value to determine the tile type
             float noiseValue = Mathf.PerlinNoise(i / smoothness, seedValue);

@@ -442,6 +442,7 @@ MonoBehaviour:
   smoothness: 25.2
   minSpikeThreshold: 0.5
   maxSpikeThreshold: 0.9
+  player: {fileID: 1728101211}
   allTiles: []
   dirtTile: {fileID: 811403965030915091, guid: df9b7b9ce24667d4aa67218bb7ed596e, type: 3}
   grassTile: {fileID: 1720533515600450162, guid: 54a935026c9ca4947b660409549fe155, type: 3}
@@ -549,7 +550,7 @@ Transform:
   m_GameObject: {fileID: 1298469821}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.9817834, y: 17.8, z: -10}
+  m_LocalPosition: {x: -10, y: 17.8, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1034,6 +1035,11 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &1728101211 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+  m_PrefabInstance: {fileID: 3133217775531333729}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2005381556
 GameObject:
   m_ObjectHideFlags: 0
@@ -1122,7 +1128,7 @@ Transform:
   m_GameObject: {fileID: 2005381556}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.9817834, y: 17.8, z: -10}
+  m_LocalPosition: {x: -10, y: 17.8, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1223,7 +1229,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.9817834
+      value: -10
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.y
