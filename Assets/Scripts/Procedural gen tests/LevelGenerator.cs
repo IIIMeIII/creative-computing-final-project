@@ -1,11 +1,15 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class GenTest : MonoBehaviour {
+public class LevelGenerator : MonoBehaviour {
     [Header("Level Settings")]
     [SerializeField] int levelWidth;
-    [Range(0, 100)]
-    [SerializeField] float levelIntensity, smoothness;
+
+    [Range(10, 20)]
+    [SerializeField] float levelIntensity;
+    [Range(10, 50)]
+    [SerializeField] float smoothness;
+
     [SerializeField] float minSpikeThreshold;
     [SerializeField] float maxSpikeThreshold;
 
@@ -19,6 +23,7 @@ public class GenTest : MonoBehaviour {
     int currentChunk;
     int maxChunks = 0;
     bool hasGenerated = false; // flag if the next chunk has been generated
+    List<GameObject> oldTiles;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
@@ -61,14 +66,18 @@ public class GenTest : MonoBehaviour {
             //            " \n" + 
             //            "halfway point of chunk" + halfwayPoint);
 
-            // when player reaches halfway through the chunk
+            // if player reaches halfway through the chunk
             if(playerX >= halfwayPoint) {
                 int nextChunk = currentChunk + 1;
-
+                // if the next chunk is less than the max, it has not been
+                // generated yet
                 if(nextChunk > maxChunks) {
+                    UpdateIntensity();
+
                     Generate(nextChunk);
+
                     TileCheck(allTiles);
-                    DrawTiles();
+                    DrawTiles(nextChunk);
 
                     maxChunks = nextChunk;
                     //Debug.Log("most chunks generated" + maxChunks);
@@ -76,6 +85,21 @@ public class GenTest : MonoBehaviour {
                     hasGenerated = true;
                 }
             }
+        }
+    }
+
+    void UpdateIntensity() {
+        // increase or decrease the intensity and smoothness of the level
+        float probability = Random.value;
+        float changeValue = Random.Range(5, 10);
+
+        if(probability > 0.5 ) {
+            levelIntensity += changeValue;
+            smoothness += changeValue;
+        }
+        else {
+            levelIntensity -= changeValue;
+            smoothness -= changeValue;
         }
     }
 
@@ -95,12 +119,20 @@ public class GenTest : MonoBehaviour {
                 tileType = grassTile;
             }
 
-            InitialiseTiles(tileType);
+            AddTiles(allTiles, tileType);
         }
     }
 
-    void DrawTiles() {
-        for(int x = 0; x < allTiles.Count; x++) {
+    void DrawTiles(int chunkNum = 0) {
+        int startX = chunkNum * levelWidth;
+
+        // draw tiles from the new chunk only
+        for(int x = startX; x < startX + levelWidth; x++) {
+            // skip tiles with no type
+            if(x >= allTiles.Count) {
+                continue; 
+            }
+
             float noiseValue = Mathf.PerlinNoise(x / smoothness, seedValue);
             int levelHeight = Mathf.RoundToInt(levelIntensity * noiseValue);
 
@@ -108,13 +140,13 @@ public class GenTest : MonoBehaviour {
                 SpawnObject(dirtTile, x, y);
             }
             SpawnObject(allTiles[x], x, levelHeight);
-
         }
+     
     }
     
-    void InitialiseTiles(GameObject inTile) {
+    void AddTiles(List<GameObject> tileList, GameObject inTile) {
         //Debug.Log(inTile.name);
-        allTiles.Add(inTile);
+        tileList.Add(inTile);
     }
 
     void TileCheck(List<GameObject> tiles) {
