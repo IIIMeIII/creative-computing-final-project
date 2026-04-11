@@ -15,21 +15,25 @@ public class LevelGenerator : MonoBehaviour {
 
     [Header("Required Objects")]
     [SerializeField] List<GameObject> allTiles;
+    [SerializeField] List<GameObject> collectables;
     [SerializeField] GameObject player;
-    [SerializeField] GameObject dirtTile, grassTile, spikeTile, startZone;
+    [SerializeField] GameObject dirtTile, grassTile, spikeTile, coin, startZone;
     [SerializeField] Transform parent;
 
     float seedValue;
+
     int currentChunk;
     int maxChunks = 0;
     bool hasGenerated = false; // flag if the next chunk has been generated
-    List<GameObject> oldTiles;
+
+    List<GameObject> oldTiles; // store previously generated tiles that need to be destroyed
+    public List<int> coinIndex;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         seedValue = Random.Range(-100000000, 100000000);
 
-        GenerateStartZone();
+        Instantiate(startZone);
         Generate();
         TileCheck(allTiles);
         DrawTiles();
@@ -43,17 +47,13 @@ public class LevelGenerator : MonoBehaviour {
 
         // when the player enters the next chunk of generated terrain
         if(playerChunkIndex != currentChunk) {
-            Debug.Log("player chunk index " + playerChunkIndex + "\n" + "current chunk index" + currentChunk);
+            //Debug.Log("player chunk index " + playerChunkIndex + "\n" + "current chunk index" + currentChunk);
             // update current chunk index and reset generation flag
             currentChunk = playerChunkIndex;
             hasGenerated = false;
         }
 
         UpdateLevel(playerPosX);
-    }
-
-    void GenerateStartZone() {
-        Instantiate(startZone);
     }
 
     void UpdateLevel(float playerX) {
@@ -90,7 +90,7 @@ public class LevelGenerator : MonoBehaviour {
 
     void UpdateIntensity() {
         // increase or decrease the intensity and smoothness of the level
-        float probability = Random.value;
+        float probability = Random.value; // random number between 0 & 1
         float changeValue = Random.Range(5, 10);
 
         if(probability > 0.5 ) {
@@ -109,7 +109,8 @@ public class LevelGenerator : MonoBehaviour {
         for(int i = startX; i < startX + levelWidth; i++) {
             GameObject tileType;
             // noise value to determine the tile type
-            float noiseValue = Mathf.PerlinNoise(i / smoothness, seedValue);
+            var (noiseValue, num) = CalculateHeight(i);
+            //float noiseValue = Mathf.PerlinNoise(i / smoothness, seedValue);
 
             // Debug.Log("Current noise value" + noiseValue);
             if(noiseValue > minSpikeThreshold && noiseValue < maxSpikeThreshold) {
@@ -132,16 +133,29 @@ public class LevelGenerator : MonoBehaviour {
             if(x >= allTiles.Count) {
                 continue; 
             }
-
-            float noiseValue = Mathf.PerlinNoise(x / smoothness, seedValue);
-            int levelHeight = Mathf.RoundToInt(levelIntensity * noiseValue);
+            var (noiseValue, levelHeight) = CalculateHeight(x);
 
             for(int y = 0; y < levelHeight; y++) {
                 SpawnObject(dirtTile, x, y);
             }
             SpawnObject(allTiles[x], x, levelHeight);
+            //SpawnObject(collectables[x], x, levelHeight + 5);
         }
-     
+
+        // draw coins
+        for(int x = startX; x < startX + collectables.Count; x++) {
+            var (noiseValue, levelHeight) = CalculateHeight(x);
+            SpawnObject(collectables[x], coinIndex[ x ], levelHeight + 5);
+            Debug.Log("Current coin: " + collectables[ x ] + "spawned at xPos " + coinIndex[ x ]);
+        }
+    }
+
+    // calculate perlin noise
+    (float, int) CalculateHeight(int x) {
+        float noise = Mathf.PerlinNoise(x / smoothness, seedValue);
+        int height = Mathf.RoundToInt(levelIntensity * noise);
+        
+        return (noise,  height);
     }
     
     void AddTiles(List<GameObject> tileList, GameObject inTile) {
@@ -151,8 +165,9 @@ public class LevelGenerator : MonoBehaviour {
 
     void TileCheck(List<GameObject> tiles) {
         int spikeCount = 0;
-        for(int i = 0; i < allTiles.Count; i++) {
-            if(allTiles[ i ].name == "Spike") {
+
+        for(int i = 0; i < tiles.Count; i++) {
+            if(tiles[i].name == "Spike") {
                 //Debug.Log("spike found");
                 spikeCount++;
             }
@@ -163,9 +178,12 @@ public class LevelGenerator : MonoBehaviour {
             }
 
             if(spikeCount > 4) {
-                //Debug.Log("replacing tile: " + allTiles[ i ] + "at index" + i);
-                allTiles[ i ] = grassTile;
+                //Debug.Log("replacing tile: " + tiles[ i ] + "at index" + i);
+                tiles[i] = grassTile;
                 spikeCount = 0;
+                // add a coin to collectable array
+                AddTiles(collectables, coin);
+                coinIndex.Add(i);
                 //Debug.Log("counter: " + spikeCount);
             }
         }

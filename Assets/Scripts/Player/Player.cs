@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class Player : MonoBehaviour {
     [SerializeField] Rigidbody2D rb2D;
@@ -93,5 +94,19 @@ public class Player : MonoBehaviour {
     private void OnDrawGizmosSelected() {
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireCube(groundCheckPos.position, groundCheckSize);
+    }
+
+    // obstacle collision detection
+    private void OnCollisionEnter2D(Collision2D collision) {
+        if(collision.gameObject.tag == "Obstacle") {
+            Debug.Log("you hit an obstacle: " + collision.gameObject.name);
+            Die();
+        }
+    }
+
+    // kill player
+    private void Die() {
+        // currently reload scene
+        SceneManager.LoadScene("test");
     }
 }

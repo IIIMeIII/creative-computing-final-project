@@ -438,17 +438,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GenTest
   levelWidth: 100
-  levelIntensity: 15
+  levelIntensity: 10
   smoothness: 25.2
   minSpikeThreshold: 0.5
   maxSpikeThreshold: 0.9
-  player: {fileID: 1728101211}
   allTiles: []
+  collectables: []
+  player: {fileID: 1728101211}
   dirtTile: {fileID: 811403965030915091, guid: df9b7b9ce24667d4aa67218bb7ed596e, type: 3}
   grassTile: {fileID: 1720533515600450162, guid: 54a935026c9ca4947b660409549fe155, type: 3}
   spikeTile: {fileID: 484152729329601255, guid: e45f7653d2d8f134aa44ae018102eca3, type: 3}
+  coin: {fileID: 4095306913231887713, guid: bea7a952c4a1d6d44b5df6d2ce6092b5, type: 3}
   startZone: {fileID: 837734670452964827, guid: 03834b9f4fc835a4d9db87ab56d7d4b5, type: 3}
   parent: {fileID: 1452547086}
+  coinIndex: 
 --- !u!1 &1298469821
 GameObject:
   m_ObjectHideFlags: 0
