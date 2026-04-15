@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 54027489769078653}
   - component: {fileID: 781010254603949963}
   - component: {fileID: 4095571439347107254}
-  - component: {fileID: 7334474157606907167}
+  - component: {fileID: 4575938654119677405}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -196,7 +196,7 @@ MonoBehaviour:
   m_ActionEvents:
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7334474157606907167}
+      - m_Target: {fileID: 4575938654119677405}
         m_TargetAssemblyTypeName: Player, Assembly-CSharp
         m_MethodName: Move
         m_Mode: 0
@@ -212,7 +212,7 @@ MonoBehaviour:
     m_ActionName: 'Player/Move[/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7334474157606907167}
+      - m_Target: {fileID: 4575938654119677405}
         m_TargetAssemblyTypeName: Player, Assembly-CSharp
         m_MethodName: Jump
         m_Mode: 0
@@ -243,7 +243,7 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!114 &7334474157606907167
+--- !u!114 &4575938654119677405
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -252,18 +252,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 1168322206157110558}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d8a2b7227112354386a4c73c6473bff, type: 3}
+  m_Script: {fileID: 11500000, guid: 887a3a901380ab04697dd19e36d0fefe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  rb2D: {fileID: 54027489769078653}
+  rb2D: {fileID: 0}
   moveSpeed: 5
   jumpHeight: 10
   maxJumps: 2
   baseGravity: 2
-  maxFallSpeed: 5
-  FallSpeedMultiplier: 1.5
+  maxFallSpeed: 7
+  FallSpeedMultiplier: 1.8
   groundCheckPos: {fileID: 3206383578448762277}
-  groundCheckSize: {x: 0.55, y: 0.08}
+  groundCheckSize: {x: 0.45, y: 0.05}
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -293,7 +293,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: -0.558, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 0.05, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3557066469875422273}

@@ -5,7 +5,7 @@ public class LevelGenerator : MonoBehaviour {
     [Header("Level Settings")]
     [SerializeField] int levelWidth;
 
-    [Range(10, 20)]
+    [Range(5, 10)]
     [SerializeField] float levelIntensity;
     [Range(10, 50)]
     [SerializeField] float smoothness;
@@ -15,9 +15,8 @@ public class LevelGenerator : MonoBehaviour {
 
     [Header("Required Objects")]
     [SerializeField] List<GameObject> allTiles;
-    [SerializeField] List<GameObject> collectables;
     [SerializeField] GameObject player;
-    [SerializeField] GameObject dirtTile, grassTile, spikeTile, coin, startZone;
+    [SerializeField] GameObject dirtTile, grassTile, spikeTile, coin, startZone, checkpoint;
     [SerializeField] Transform parent;
 
     float seedValue;
@@ -27,11 +26,13 @@ public class LevelGenerator : MonoBehaviour {
     bool hasGenerated = false; // flag if the next chunk has been generated
 
     List<GameObject> oldTiles; // store previously generated tiles that need to be destroyed
-    public List<int> coinIndex;
+
+    private void Awake() {
+        seedValue = Random.Range(-100000000, 100000000);
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
-        seedValue = Random.Range(-100000000, 100000000);
 
         Instantiate(startZone);
         Generate();
@@ -120,7 +121,7 @@ public class LevelGenerator : MonoBehaviour {
                 tileType = grassTile;
             }
 
-            AddTiles(allTiles, tileType);
+            AddToList(allTiles, tileType);
         }
     }
 
@@ -139,15 +140,9 @@ public class LevelGenerator : MonoBehaviour {
                 SpawnObject(dirtTile, x, y);
             }
             SpawnObject(allTiles[x], x, levelHeight);
-            //SpawnObject(collectables[x], x, levelHeight + 5);
         }
 
-        // draw coins
-        for(int x = startX; x < startX + collectables.Count; x++) {
-            var (noiseValue, levelHeight) = CalculateHeight(x);
-            SpawnObject(collectables[x], coinIndex[ x ], levelHeight + 5);
-            Debug.Log("Current coin: " + collectables[ x ] + "spawned at xPos " + coinIndex[ x ]);
-        }
+        SpawnObject(checkpoint, startX + levelWidth, 0);
     }
 
     // calculate perlin noise
@@ -155,12 +150,12 @@ public class LevelGenerator : MonoBehaviour {
         float noise = Mathf.PerlinNoise(x / smoothness, seedValue);
         int height = Mathf.RoundToInt(levelIntensity * noise);
         
-        return (noise,  height);
+        return (noise, height);
     }
     
-    void AddTiles(List<GameObject> tileList, GameObject inTile) {
+    void AddToList(List<GameObject> list, GameObject obj) {
         //Debug.Log(inTile.name);
-        tileList.Add(inTile);
+        list.Add(obj);
     }
 
     void TileCheck(List<GameObject> tiles) {
@@ -181,9 +176,6 @@ public class LevelGenerator : MonoBehaviour {
                 //Debug.Log("replacing tile: " + tiles[ i ] + "at index" + i);
                 tiles[i] = grassTile;
                 spikeCount = 0;
-                // add a coin to collectable array
-                AddTiles(collectables, coin);
-                coinIndex.Add(i);
                 //Debug.Log("counter: " + spikeCount);
             }
         }
