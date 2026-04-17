@@ -136,6 +136,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 614063152346841253, guid: 8af412aa7068cde4384361d2d3450bf9, type: 3}
+      propertyPath: m_BrainParameters.VectorObservationSize
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 614063152346841253, guid: 8af412aa7068cde4384361d2d3450bf9, type: 3}
       propertyPath: m_BrainParameters.VectorActionSize.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -153,7 +157,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 614063152346841253, guid: 8af412aa7068cde4384361d2d3450bf9, type: 3}
       propertyPath: 'm_BrainParameters.m_ActionSpec.BranchSizes.Array.data[0]'
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1068410727749928810, guid: 8af412aa7068cde4384361d2d3450bf9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -199,6 +203,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Agent
       objectReference: {fileID: 0}
+    - target: {fileID: 6010950163487306183, guid: 8af412aa7068cde4384361d2d3450bf9, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1714258404}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
