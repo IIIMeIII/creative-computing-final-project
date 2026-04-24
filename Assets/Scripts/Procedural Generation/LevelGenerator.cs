@@ -4,6 +4,7 @@ using UnityEngine;
 public class LevelGenerator : MonoBehaviour {
     [Header("Level Settings")]
     [SerializeField] int levelWidth;
+    [SerializeField] int levelHeight;
 
     [Range(5, 10)]
     [SerializeField] float levelIntensity;
@@ -94,7 +95,7 @@ public class LevelGenerator : MonoBehaviour {
         float probability = Random.value; // random number between 0 & 1
         float changeValue = Random.Range(5, 10);
 
-        if(probability > 0.5 ) {
+        if(probability > 0.5) {
             levelIntensity += changeValue;
             smoothness += changeValue;
         }
@@ -132,14 +133,14 @@ public class LevelGenerator : MonoBehaviour {
         for(int x = startX; x < startX + levelWidth; x++) {
             // skip tiles with no type
             if(x >= allTiles.Count) {
-                continue; 
+                continue;
             }
             var (noiseValue, levelHeight) = CalculateHeight(x);
 
             for(int y = 0; y < levelHeight; y++) {
                 SpawnObject(dirtTile, x, y);
             }
-            SpawnObject(allTiles[x], x, levelHeight);
+            SpawnObject(allTiles[ x ], x, levelHeight);
         }
 
         SpawnObject(checkpoint, startX + levelWidth, 0);
@@ -149,10 +150,11 @@ public class LevelGenerator : MonoBehaviour {
     (float, int) CalculateHeight(int x) {
         float noise = Mathf.PerlinNoise(x / smoothness, seedValue);
         int height = Mathf.RoundToInt(levelIntensity * noise);
-        
+
+        levelHeight = height;
         return (noise, height);
     }
-    
+
     void AddToList(List<GameObject> list, GameObject obj) {
         //Debug.Log(inTile.name);
         list.Add(obj);
@@ -162,7 +164,7 @@ public class LevelGenerator : MonoBehaviour {
         int spikeCount = 0;
 
         for(int i = 0; i < tiles.Count; i++) {
-            if(tiles[i].name == "Spike") {
+            if(tiles[ i ].name == "Spike") {
                 //Debug.Log("spike found");
                 spikeCount++;
             }
@@ -174,7 +176,7 @@ public class LevelGenerator : MonoBehaviour {
 
             if(spikeCount > 4) {
                 //Debug.Log("replacing tile: " + tiles[ i ] + "at index" + i);
-                tiles[i] = grassTile;
+                tiles[ i ] = grassTile;
                 spikeCount = 0;
                 //Debug.Log("counter: " + spikeCount);
             }
@@ -185,4 +187,17 @@ public class LevelGenerator : MonoBehaviour {
         obj = Instantiate(obj, new Vector2(width, height), Quaternion.identity);
         obj.transform.parent = parent;
     }
+
+    // getters to be used by agent
+    public int LevelWidth {
+        get {
+            return levelWidth;
+        }
+    }
+
+    public int LevelHeight {
+        get {
+            return levelHeight;
+        }
+    } 
 }

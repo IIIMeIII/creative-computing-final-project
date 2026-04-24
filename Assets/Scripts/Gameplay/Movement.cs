@@ -98,17 +98,9 @@ public class Movement : MonoBehaviour {
         Gizmos.DrawWireCube(groundCheckPos.position, groundCheckSize);
     }
 
-    // obstacle collision detection
-    protected void OnCollisionEnter2D(Collision2D collision) {
-        if(collision.gameObject.tag == "Obstacle") {
-            Debug.Log("you hit an obstacle: " + collision.gameObject.name);
-            Die();
-        }
-    }
+    /*
+     *  GETTERS
+    */
 
-    // kill player
-    protected virtual void Die() {
-        // currently reload scene
-        SceneManager.LoadScene("test");
-    }
+    // MOVE SPEED, JUMPS REMAINING, MAX JUMPS, JUMP HEIGHT
 }
