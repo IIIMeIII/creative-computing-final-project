@@ -4,11 +4,11 @@ using Unity.MLAgents.Actuators;
 using Unity.MLAgents.Sensors;
 using System;
 
-[RequireComponent(typeof(Movement))]
+[RequireComponent(typeof(BaseBehaviour))]
 [RequireComponent(typeof(Rigidbody2D))]
 public class AgentBehaviour : Agent {
     [Header("Required Components")]
-    [SerializeField] Movement movement; // basic movement functions
+    [SerializeField] BaseBehaviour movement; // basic movement functions
     [SerializeField] LevelGenerator levelGenerator; // level generator variables
     [SerializeField] Rigidbody2D rb2D;
     [SerializeField] GameObject player;
@@ -18,7 +18,7 @@ public class AgentBehaviour : Agent {
     [SerializeField] bool debugRays = true;
 
     void Start() {
-        movement = GetComponent<Movement>();
+        movement = GetComponent<BaseBehaviour>();
         rb2D = GetComponent<Rigidbody2D>();
         // find level generator script on existing game object (in this case "Manager")
         levelGenerator = FindFirstObjectByType<LevelGenerator>();

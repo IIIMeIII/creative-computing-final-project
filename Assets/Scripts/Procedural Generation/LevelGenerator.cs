@@ -6,13 +6,22 @@ public class LevelGenerator : MonoBehaviour {
     [SerializeField] int levelWidth;
     [SerializeField] int levelHeight;
 
-    [Range(5, 10)]
-    [SerializeField] float levelIntensity;
-    [Range(10, 50)]
-    [SerializeField] float smoothness;
+    [SerializeField] float levelIntensity = 10f;
+    [SerializeField] float smoothness = 25.5f;
 
     [SerializeField] float minSpikeThreshold;
     [SerializeField] float maxSpikeThreshold;
+    [SerializeField] float coinChance = 0.1f;
+
+    [Header("Update values")]
+    [SerializeField] float intensityStep = 0.2f;
+    [SerializeField] float smoothnessStep = 0.4f;
+    [SerializeField] float minLevelIntensity = 10f;
+    [SerializeField] float maxLevelIntensity = 20f;
+    [SerializeField] float minSmoothness = 15f;
+    [SerializeField] float maxSmoothness = 40f;
+
+    
 
     [Header("Required Objects")]
     [SerializeField] List<GameObject> allTiles;
@@ -93,16 +102,22 @@ public class LevelGenerator : MonoBehaviour {
     void UpdateIntensity() {
         // increase or decrease the intensity and smoothness of the level
         float probability = Random.value; // random number between 0 & 1
-        float changeValue = Random.Range(5, 10);
 
         if(probability > 0.5) {
-            levelIntensity += changeValue;
-            smoothness += changeValue;
+            levelIntensity += intensityStep;
+            smoothness += smoothnessStep;
         }
         else {
-            levelIntensity -= changeValue;
-            smoothness -= changeValue;
+            levelIntensity -= intensityStep;
+            smoothness -= smoothnessStep;
         }
+
+        // make sure they do not go above/below the min/max values
+        // clamp will return the minimum value if the value < min
+        // maximum if value > max
+        // returns value if none apply
+        levelIntensity = Mathf.Clamp(levelIntensity, minLevelIntensity, maxLevelIntensity);
+        smoothness = Mathf.Clamp(smoothness, minSmoothness, maxSmoothness);
     }
 
     void Generate(int chunkNum = 0) {
@@ -122,7 +137,7 @@ public class LevelGenerator : MonoBehaviour {
                 tileType = grassTile;
             }
 
-            AddToList(allTiles, tileType);
+            allTiles.Add(tileType);
         }
     }
 
@@ -137,10 +152,18 @@ public class LevelGenerator : MonoBehaviour {
             }
             var (noiseValue, levelHeight) = CalculateHeight(x);
 
+            // draw dirt
             for(int y = 0; y < levelHeight; y++) {
                 SpawnObject(dirtTile, x, y);
             }
+            // draw top tiles (grass/spikes)
             SpawnObject(allTiles[ x ], x, levelHeight);
+
+            // spawn coins randomly
+            float probability = Random.value;
+            if(probability < coinChance) {
+                SpawnObject(coin, x, levelHeight + 4);
+            }
         }
 
         SpawnObject(checkpoint, startX + levelWidth, 0);
@@ -153,11 +176,6 @@ public class LevelGenerator : MonoBehaviour {
 
         levelHeight = height;
         return (noise, height);
-    }
-
-    void AddToList(List<GameObject> list, GameObject obj) {
-        //Debug.Log(inTile.name);
-        list.Add(obj);
     }
 
     void TileCheck(List<GameObject> tiles) {

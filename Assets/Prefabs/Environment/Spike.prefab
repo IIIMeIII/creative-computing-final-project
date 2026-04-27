@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2179447648620853252}
   - component: {fileID: 947714900376371824}
   - component: {fileID: 2932001730711574016}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spike
   m_TagString: Obstacle
   m_Icon: {fileID: 0}

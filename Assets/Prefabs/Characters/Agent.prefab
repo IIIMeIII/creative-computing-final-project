@@ -73,9 +73,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1412654982594498235}
-    - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 6010950163487306183}
     - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       insertIndex: -1
@@ -83,6 +80,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8294619769644626265}
+    - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4712728922985500206}
   m_SourcePrefab: {fileID: 100100000, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
 --- !u!4 &1437105808993502862 stripped
 Transform:
@@ -94,30 +94,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
   m_PrefabInstance: {fileID: 4579876042669347627}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1412654982594498235
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3438579840948710965}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d8a2b7227112354386a4c73c6473bff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Movement
-  rb2D: {fileID: 0}
-  moveSpeed: 5
-  jumpHeight: 10
-  maxJumps: 2
-  baseGravity: 2
-  maxFallSpeed: 7
-  FallSpeedMultiplier: 1.8
-  groundCheckPos: {fileID: 1437105808993502862}
-  groundCheckSize: {x: 0.45, y: 0.05}
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 8
 --- !u!114 &6010950163487306183
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -135,7 +111,11 @@ MonoBehaviour:
   hasUpgradedFromAgentParameters: 1
   MaxStep: 0
   movement: {fileID: 0}
+  levelGenerator: {fileID: 0}
   rb2D: {fileID: 0}
+  player: {fileID: 0}
+  rayLength: 6
+  debugRays: 1
 --- !u!114 &614063152346841253
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -182,3 +162,30 @@ MonoBehaviour:
   DecisionPeriod: 5
   DecisionStep: 0
   TakeActionsBetweenDecisions: 1
+--- !u!114 &4712728922985500206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3438579840948710965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21a0b88147d0f4f418faaa278a5bba66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BaseBehaviour
+  rb2D: {fileID: 0}
+  moveSpeed: 5
+  jumpHeight: 5
+  maxJumps: 2
+  baseGravity: 2
+  maxFallSpeed: 5
+  FallSpeedMultiplier: 1.5
+  groundCheckPos: {fileID: 1437105808993502862}
+  groundCheckSize: {x: 0.45, y: 0.05}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  maxLives: 3
+  invincibleDuration: 5
+  healthUI: {fileID: 0}

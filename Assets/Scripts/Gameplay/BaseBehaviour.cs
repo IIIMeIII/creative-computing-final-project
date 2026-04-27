@@ -1,33 +1,47 @@
+using System.Collections;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-public class Movement : MonoBehaviour {
+public class BaseBehaviour : MonoBehaviour {
     [SerializeField] protected Rigidbody2D rb2D;
-    //[Header("Movement")]
+    [Header("Movement")]
     [SerializeField] protected float moveSpeed = 5.0f;
     protected float horizontalMovement;
 
-    //[Header("Jumping")]
+    [Header("Jumping")]
     [SerializeField] protected float jumpHeight = 5f;
     [SerializeField] protected int maxJumps = 2;
     protected int jumpsRemaining;
     protected bool isJumping;
 
-    //[Header("Gravity")]
+    [Header("Gravity")]
     [SerializeField] protected float baseGravity = 2f;
     [SerializeField] protected float maxFallSpeed = 5f;
     [SerializeField] protected float FallSpeedMultiplier = 1.5f;
 
-    //[Header("GroundCheck")]
+    [Header("GroundCheck")]
     [SerializeField] protected Transform groundCheckPos; // used to get coordinates
     [SerializeField] protected Vector2 groundCheckSize = new Vector2(0.5f, 0.5f);
     [SerializeField] protected LayerMask groundLayer;   // used to check if the player is touching anything labled as ground
+
+    [Header("Lives and Health management")]
+    public int maxLives = 3;
+    int currentLives;
+
+    [SerializeField] float invincibleDuration = 5f;
+    bool isInvincible = false;
+
+    [SerializeField] HealthUI healthUI;
+    SpriteRenderer spriteRenderer;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected virtual void Start() {
         // initialise rigidbody component
         rb2D = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+
+        currentLives = maxLives;
+        healthUI.SetLives(currentLives);
     }
 
     // Update is called once per frame
@@ -96,6 +110,61 @@ public class Movement : MonoBehaviour {
     protected void OnDrawGizmosSelected() {
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireCube(groundCheckPos.position, groundCheckSize);
+    }
+
+    // obstacle collision detection
+    void OnCollisionEnter2D(Collision2D collision) {
+        if(collision.gameObject.tag == "Obstacle") {
+            Debug.Log("you hit an obstacle: " + collision.gameObject.name);
+            TakeDamage(1);
+        }
+    }
+
+    public void TakeDamage(int damage) {
+        if(isInvincible) {
+            Debug.Log("player is invincible. no damage taken");
+            StartCoroutine(Invincibility());
+            return;
+        }
+
+        currentLives -= damage;
+        healthUI.updateLives(currentLives);
+        StartCoroutine(FlashRed());
+
+        if(currentLives < 0) {
+            Die();
+        }
+    }
+
+    // kill player/agent
+    protected virtual void Die() {
+        // currently reload scene
+        SceneManager.LoadScene("test");
+    }
+
+    // change the sprite to red when taking damage
+    IEnumerator FlashRed() {
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(0.2f);
+        spriteRenderer.color = Color.white;
+        isInvincible = true;
+    }
+
+    // change the sprite to green when invincible
+    IEnumerator Invincibility() {
+        float timer = 0f;
+
+        while(timer < invincibleDuration) {
+            spriteRenderer.color = Color.green;
+            yield return new WaitForSeconds(0.1f);
+            spriteRenderer.color = Color.white;
+
+            timer += 0.1f;
+        }
+
+        
+        spriteRenderer.color = Color.white;
+        isInvincible = false;
     }
 
     /*
