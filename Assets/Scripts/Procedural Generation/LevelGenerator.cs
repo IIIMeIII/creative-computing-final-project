@@ -5,12 +5,14 @@ public class LevelGenerator : MonoBehaviour {
     [Header("Level Settings")]
     [SerializeField] int levelWidth;
     [SerializeField] int levelHeight;
+    [SerializeField] bool isTraining = false;
 
     [SerializeField] float levelIntensity = 10f;
     [SerializeField] float smoothness = 25.5f;
 
     [SerializeField] float minSpikeThreshold;
     [SerializeField] float maxSpikeThreshold;
+    [SerializeField] int maxSpikes = 4;
     [SerializeField] float coinChance = 0.1f;
 
     [Header("Update values")]
@@ -21,12 +23,10 @@ public class LevelGenerator : MonoBehaviour {
     [SerializeField] float minSmoothness = 15f;
     [SerializeField] float maxSmoothness = 40f;
 
-    
-
     [Header("Required Objects")]
     [SerializeField] List<GameObject> allTiles;
-    [SerializeField] GameObject player;
-    [SerializeField] GameObject dirtTile, grassTile, spikeTile, coin, startZone, checkpoint;
+    [SerializeField] GameObject player, agent;
+    [SerializeField] GameObject dirtTile, grassTile, spikeTile, coin, startZone, checkpoint, greatCoin;
     [SerializeField] Transform parent;
 
     float seedValue;
@@ -36,6 +36,9 @@ public class LevelGenerator : MonoBehaviour {
     bool hasGenerated = false; // flag if the next chunk has been generated
 
     List<GameObject> oldTiles; // store previously generated tiles that need to be destroyed
+    List<int> greatCoinPositions = new List<int>(); // store previously generated tiles that need to be destroyed
+    Checkpoint checkpointScript;
+
 
     private void Awake() {
         seedValue = Random.Range(-100000000, 100000000);
@@ -52,9 +55,17 @@ public class LevelGenerator : MonoBehaviour {
 
     void Update() {
         // x position of player
-        float playerPosX = player.GetComponent<Transform>().position.x;
-        // index of chunk the player is on
-        int playerChunkIndex = Mathf.FloorToInt(playerPosX / levelWidth);
+        float furthestPosX = 0;
+
+        if(player != null) {
+            furthestPosX = Mathf.Max(furthestPosX, player.transform.position.x);
+        }
+        if(agent != null) {
+            furthestPosX = Mathf.Max(furthestPosX, agent.transform.position.x);
+        }
+
+        // index of chunk the player/ agent is on
+        int playerChunkIndex = Mathf.FloorToInt(furthestPosX / levelWidth);
 
         // when the player enters the next chunk of generated terrain
         if(playerChunkIndex != currentChunk) {
@@ -64,7 +75,7 @@ public class LevelGenerator : MonoBehaviour {
             hasGenerated = false;
         }
 
-        UpdateLevel(playerPosX);
+        UpdateLevel(furthestPosX);
     }
 
     void UpdateLevel(float playerX) {
@@ -166,7 +177,19 @@ public class LevelGenerator : MonoBehaviour {
             }
         }
 
-        SpawnObject(checkpoint, startX + levelWidth, 0);
+        if(isTraining) {
+            GameObject checkpointObject = Instantiate(checkpoint, new Vector2(startX + levelWidth, 0), Quaternion.identity);
+            // use string interpolation to substitute the chunk number to rename the checkpoint
+            checkpointObject.name = $"Checkpoint_{chunkNum}";
+
+            // set the index of the checkpoint
+            checkpointScript = checkpointObject.GetComponent<Checkpoint>();
+            if(checkpointScript != null) {
+                checkpointScript.checkpointIndex = chunkNum;
+            }
+        }
+
+        SpawnGreatCoin();
     }
 
     // calculate perlin noise
@@ -180,11 +203,13 @@ public class LevelGenerator : MonoBehaviour {
 
     void TileCheck(List<GameObject> tiles) {
         int spikeCount = 0;
+        int lastSpikeIndex = -1;
 
         for(int i = 0; i < tiles.Count; i++) {
             if(tiles[ i ].name == "Spike") {
                 //Debug.Log("spike found");
                 spikeCount++;
+                lastSpikeIndex = i;
             }
             else {
                 //Debug.Log("grass found");
@@ -192,11 +217,26 @@ public class LevelGenerator : MonoBehaviour {
                 //Debug.Log("counter: " + spikeCount);
             }
 
-            if(spikeCount > 4) {
+            if(spikeCount > maxSpikes) {
                 //Debug.Log("replacing tile: " + tiles[ i ] + "at index" + i);
                 tiles[ i ] = grassTile;
+                int rewardZoneIndex = i;
+
                 spikeCount = 0;
                 //Debug.Log("counter: " + spikeCount);
+               greatCoinPositions.Add(i);
+            }
+        }
+    }
+
+    void SpawnGreatCoin() {
+        foreach(int i in greatCoinPositions) {
+            if(i < allTiles.Count) {
+                var (noise, height) = CalculateHeight(i);
+                float xPos = i;
+                float yPos = height + 1;
+
+                GameObject reward = Instantiate(greatCoin, new Vector2(xPos, yPos), Quaternion.identity);
             }
         }
     }

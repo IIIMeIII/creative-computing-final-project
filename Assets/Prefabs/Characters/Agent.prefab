@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1001 &4579876042669347627
+--- !u!1001 &7341939718342952213
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -12,17 +12,33 @@ PrefabInstance:
       propertyPath: m_Name
       value: Agent
       objectReference: {fileID: 0}
+    - target: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1640837040827443795, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 311352632598324967, guid: 9e119c349b2ca7a468b768d7a9110642, type: 3}
+    - target: {fileID: 1640837040827443795, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1640837040827443795, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1640837040827443795, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10
+      value: -11.244278
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 17.8
+      value: 17.609161
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.z
@@ -34,15 +50,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -56,16 +72,19 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4095571439347107254, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: m_ActionEvents.Array.data[0].m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
+    - target: {fileID: 4575938654119677405, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      propertyPath: jumpHeight
+      value: 10
       objectReference: {fileID: 0}
-    - target: {fileID: 4095571439347107254, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
+    - target: {fileID: 4575938654119677405, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      propertyPath: maxFallSpeed
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4575938654119677405, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
+      propertyPath: FallSpeedMultiplier
+      value: 1.8
       objectReference: {fileID: 0}
     m_RemovedComponents:
-    - {fileID: 7334474157606907167, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
     - {fileID: 4575938654119677405, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
     - {fileID: 4095571439347107254, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
     m_RemovedGameObjects: []
@@ -73,34 +92,61 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6010950163487306183}
+      addedObject: {fileID: 8044037837186667421}
     - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 614063152346841253}
+      addedObject: {fileID: 5560839850082242125}
     - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 8294619769644626265}
+      addedObject: {fileID: 7925797408215323462}
     - targetCorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4712728922985500206}
+      addedObject: {fileID: 290683870097886721}
   m_SourcePrefab: {fileID: 100100000, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
---- !u!4 &1437105808993502862 stripped
+--- !u!4 &5304276802665730224 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3206383578448762277, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-  m_PrefabInstance: {fileID: 4579876042669347627}
+  m_PrefabInstance: {fileID: 7341939718342952213}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &3438579840948710965 stripped
+--- !u!1 &8490826387879901195 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-  m_PrefabInstance: {fileID: 4579876042669347627}
+  m_PrefabInstance: {fileID: 7341939718342952213}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6010950163487306183
+--- !u!114 &8044037837186667421
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3438579840948710965}
+  m_GameObject: {fileID: 8490826387879901195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21a0b88147d0f4f418faaa278a5bba66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BaseBehaviour
+  rb2D: {fileID: 0}
+  moveSpeed: 5
+  jumpHeight: 15
+  maxJumps: 2
+  baseGravity: 2
+  maxFallSpeed: 5
+  FallSpeedMultiplier: 1.5
+  groundCheckPos: {fileID: 5304276802665730224}
+  groundCheckSize: {x: 0.45, y: 0.05}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  maxLives: 3
+  invincibleDuration: 2
+  healthUI: {fileID: 0}
+--- !u!114 &5560839850082242125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8490826387879901195}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 56dc5fcd0f4e6a942bd3789a3157ea8f, type: 3}
@@ -110,19 +156,32 @@ MonoBehaviour:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
   MaxStep: 0
-  movement: {fileID: 0}
+  baseBehaviour: {fileID: 0}
   levelGenerator: {fileID: 0}
   rb2D: {fileID: 0}
-  player: {fileID: 0}
   rayLength: 6
   debugRays: 1
---- !u!114 &614063152346841253
+  backwardsTimeLimit: 10
+  backwardsTimeCheck: 1
+  movementReward: 0.005
+  successfulJumpReward: 0.4
+  checkpointReward: 5
+  coinReward: 0.1
+  obstaclePenalty: -2
+  backwardPenalty: -0.3
+  timePenalty: -0.001
+  jumpPenalty: -0.001
+  deathPenalty: -5
+  fallPenalty: -7
+  startPosition: {x: 0, y: 0}
+  deathThreshold: -10
+--- !u!114 &7925797408215323462
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3438579840948710965}
+  m_GameObject: {fileID: 8490826387879901195}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
@@ -147,13 +206,13 @@ MonoBehaviour:
   m_UseChildActuators: 1
   m_DeterministicInference: 0
   m_ObservableAttributeHandling: 0
---- !u!114 &8294619769644626265
+--- !u!114 &290683870097886721
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3438579840948710965}
+  m_GameObject: {fileID: 8490826387879901195}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
@@ -162,30 +221,3 @@ MonoBehaviour:
   DecisionPeriod: 5
   DecisionStep: 0
   TakeActionsBetweenDecisions: 1
---- !u!114 &4712728922985500206
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3438579840948710965}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 21a0b88147d0f4f418faaa278a5bba66, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BaseBehaviour
-  rb2D: {fileID: 0}
-  moveSpeed: 5
-  jumpHeight: 5
-  maxJumps: 2
-  baseGravity: 2
-  maxFallSpeed: 5
-  FallSpeedMultiplier: 1.5
-  groundCheckPos: {fileID: 1437105808993502862}
-  groundCheckSize: {x: 0.45, y: 0.05}
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 8
-  maxLives: 3
-  invincibleDuration: 5
-  healthUI: {fileID: 0}

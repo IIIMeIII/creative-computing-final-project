@@ -4,12 +4,12 @@ using UnityEngine.InputSystem;
 public class Player : BaseBehaviour {
     int score = 0;
 
-    private void OnEnable() {
+    void OnEnable() {
         // player listens for event
         Coin.OnCoinCollect += OnCoinCollected;
     }
 
-    private void OnDisable() {
+    void OnDisable() {
         // player stop listening for event
         Coin.OnCoinCollect -= OnCoinCollected;
     }

@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -13,6 +14,7 @@ public class BaseBehaviour : MonoBehaviour {
     [SerializeField] protected int maxJumps = 2;
     protected int jumpsRemaining;
     protected bool isJumping;
+    protected bool isGrounded;
 
     [Header("Gravity")]
     [SerializeField] protected float baseGravity = 2f;
@@ -25,14 +27,16 @@ public class BaseBehaviour : MonoBehaviour {
     [SerializeField] protected LayerMask groundLayer;   // used to check if the player is touching anything labled as ground
 
     [Header("Lives and Health management")]
-    public int maxLives = 3;
+    [SerializeField] int maxLives = 3;
     int currentLives;
 
-    [SerializeField] float invincibleDuration = 5f;
+    [SerializeField] float invincibleDuration = 2f;
     bool isInvincible = false;
 
     [SerializeField] HealthUI healthUI;
     SpriteRenderer spriteRenderer;
+
+    public event Action OnDeath;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected virtual void Start() {
@@ -103,6 +107,7 @@ public class BaseBehaviour : MonoBehaviour {
         if(Physics2D.OverlapBox(groundCheckPos.position, groundCheckSize, 0, groundLayer)) {
             // reset player jumps
             jumpsRemaining = maxJumps;
+            isGrounded = true;
         }
     }
 
@@ -147,6 +152,10 @@ public class BaseBehaviour : MonoBehaviour {
     protected virtual void Die() {
         // currently reload scene
         SceneManager.LoadScene("test");
+
+        if(OnDeath != null) {
+            OnDeath.Invoke();
+        }
     }
 
     // change the sprite to red when taking damage
@@ -179,4 +188,63 @@ public class BaseBehaviour : MonoBehaviour {
     */
 
     // MOVE SPEED, JUMPS REMAINING, MAX JUMPS, JUMP HEIGHT
+
+    public float MoveSpeed {
+        get {
+            return moveSpeed;
+        }
+    }
+
+    public int JumpsRemaining {
+        get {
+            return jumpsRemaining;
+        }
+    }
+
+    public int MaxJumps {
+        get {
+            return maxJumps;
+        }
+    }
+
+    public float JumpHeight {
+        get {
+            return jumpHeight;
+        }
+    }
+
+    public bool IsJumping {
+        get {
+            return isJumping;
+        }
+    }
+    public bool IsGrounded {
+        get {
+            return isGrounded;
+        }
+    }
+
+    public int MaxLives {
+        get {
+            return maxLives;
+        }
+    }
+
+    public int CurrentLives {
+        get {
+            return currentLives;
+        }
+    }
+
+    public float InvincibleDuration {
+        get {
+            return invincibleDuration;
+        }
+    }
+
+    public bool IsInvincible {
+        get {
+            return isInvincible;
+        }
+    }
 }
