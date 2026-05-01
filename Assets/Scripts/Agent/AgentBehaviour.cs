@@ -12,8 +12,6 @@ public class AgentBehaviour : Agent {
     [SerializeField] Rigidbody2D rb2D;
 
     [Header("Agent Rewards & Penalties")]
-    [SerializeField] float backwardsTimeLimit = 10f;
-    [SerializeField] float backwardsTimeCheck = 1f;
     [SerializeField] float maxObstacleStandingTime = 3f;
     [SerializeField] float maxStillTime = 3f;
     [SerializeField] float stillThreshold = 0.1f;
@@ -121,8 +119,9 @@ public class AgentBehaviour : Agent {
          * Raycast Observations:
          * will be used to determine what tiles the agent is interacting with
          * trying down and foward rays first
+         * 
+         * HANDLED WITH THE RayPerceptionSensor2D COMPONENT
         */
-        
 
         /*
          * Vector Observations:
@@ -250,21 +249,6 @@ public class AgentBehaviour : Agent {
         }
 
         wasOverSpike = isOverSpike;
-    }
-
-    int GetTileType(GameObject obj) {
-        if(obj.CompareTag("Obstacle")) {
-            Debug.Log("Spike hit");
-            return 1;
-        }
-        else if(obj.CompareTag("Checkpoint")) {
-            Debug.Log("Checkpoint hit");
-            return 2;
-        }
-        else {
-            Debug.Log("Ground + other hit");
-            return 0;
-        }
     }
 
     void OnCoinCollected(int amount) {

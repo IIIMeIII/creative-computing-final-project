@@ -189,7 +189,9 @@ public class LevelGenerator : MonoBehaviour {
             }
         }
 
-        SpawnGreatCoin();
+        if(isTraining) {
+            SpawnGreatCoin();
+        }
     }
 
     // calculate perlin noise
