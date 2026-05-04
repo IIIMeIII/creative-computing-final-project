@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class Player : BaseBehaviour {
     int score = 0;
@@ -30,5 +31,19 @@ public class Player : BaseBehaviour {
         else if(context.canceled) {
             JumpInput(false);
         }
+    }
+
+    // obstacle collision detection
+    void OnCollisionEnter2D(Collision2D collision) {
+        if(collision.gameObject.tag == "Obstacle") {
+            Debug.Log("you hit an obstacle: " + collision.gameObject.name);
+            TakeDamage(1);
+        }
+    }
+
+    protected override void Die() {
+        // currently reload scene
+        var scene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(scene.name);
     }
 }

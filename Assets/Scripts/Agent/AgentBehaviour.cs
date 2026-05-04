@@ -1,37 +1,42 @@
-using Unity.MLAgents.Actuators;
+
 using Unity.MLAgents;
-using UnityEngine;
+using Unity.MLAgents.Actuators;
 using Unity.MLAgents.Sensors;
-using System;
+using UnityEngine;
 
 [RequireComponent(typeof(BaseBehaviour))]
 public class AgentBehaviour : Agent {
     [Header("Required Components")]
     [SerializeField] BaseBehaviour baseBehaviour; // base functions and variables
-    [SerializeField] LevelGenerator levelGenerator; // level generator variables
+    [SerializeField] LevelGeneratorTraining levelGenerator; // level generator variables
     [SerializeField] Rigidbody2D rb2D;
 
     [Header("Agent Rewards & Penalties")]
+    [Header("Movement")]
     [SerializeField] float maxObstacleStandingTime = 3f;
     [SerializeField] float maxStillTime = 3f;
     [SerializeField] float stillThreshold = 0.1f;
-
     [SerializeField] float movementReward = 0.05f;
-    [SerializeField] float successfulJumpReward = 0.4f;
-    [SerializeField] float checkpointReward = 5f;
-    [SerializeField] float coinReward = 0.1f;
-
-    [SerializeField] float obstaclePenalty = -6f;
-    [SerializeField] float obstacleContactPenalty = -0.6f;
-    [SerializeField] float backwardPenalty = 0.3f;
-    [SerializeField] float timePenalty = -0.0005f;
+    [SerializeField] float successfulJumpReward = 0.3f;
+    [SerializeField] float jumpBonus = 1.2f;
     [SerializeField] float jumpPenalty = -0.002f;
     [SerializeField] float hesitationPenalty = -0.05f;
-    [SerializeField] float deathPenalty = -7f;
-    [SerializeField] float fallPenalty = -7f;
+    [SerializeField] float backwardPenalty = -0.03f;
 
+    [Header("Obstacles & Collectables")]
+    [SerializeField] float checkpointReward = 1f;
+    [SerializeField] float coinReward = 0.1f;
+    [SerializeField] float obstacleBonusClear = 0.1f;
+
+    [SerializeField] float obstaclePenalty = -0.5f;
+    [SerializeField] float obstacleContactPenalty = -0.6f;
+
+    [Header("Death")]
+    [SerializeField] float deathPenalty = -3f;
+
+    [Header("Other")]
     [SerializeField] Vector2 startPosition;
-    [SerializeField] float deathThreshold = -10f;
+    [SerializeField] float maxEpisodeTime = 90; // max length of an episode in seconds
 
     int lastCheckpoint = -1;
     int agentScore = 0;
@@ -41,10 +46,11 @@ public class AgentBehaviour : Agent {
     float lastXPosition;
     float stillTimer = 0f;
     float obstacleContactTimer = 0f;
+    int spikesCleared = 0;
+    private float episodeStartTime;
 
     bool wasOverSpike = false;
     bool isOnSpike = false;
-    bool isDead = false;
     bool didJump = false;
 
     new void Awake() {
@@ -52,15 +58,12 @@ public class AgentBehaviour : Agent {
         baseBehaviour = GetComponent<BaseBehaviour>();
         rb2D = GetComponent<Rigidbody2D>();
         // find level generator script on existing game object (in this case "Manager")
-        levelGenerator = FindFirstObjectByType<LevelGenerator>();
+        levelGenerator = FindFirstObjectByType<LevelGeneratorTraining>();
+
+        maxCheckpointDistance = levelGenerator.LevelWidth;
     }
 
     void Update() {
-        if(!isDead && transform.position.y < deathThreshold) {
-            // agent has fallen off the map
-            OnFallOffMap();
-        }
-
         CheckGroundBelow();
 
         float currentX = transform.position.x;
@@ -78,6 +81,14 @@ public class AgentBehaviour : Agent {
         }
 
         lastXPosition = currentX;
+
+        // check if the time limit is activated by the curriculum
+        bool timeLimitActive = levelGenerator != null && levelGenerator.timeLimitEnabled > 0.5f;
+        // force episode to end if it goes on for too long
+        if(timeLimitActive && Time.time - episodeStartTime > maxEpisodeTime) {
+            Debug.Log("episode ended due to step limit.");
+            EndEpisode();
+        }
     }
 
     new void OnEnable() {
@@ -99,12 +110,19 @@ public class AgentBehaviour : Agent {
     }
 
     public override void OnEpisodeBegin() {
+        episodeStartTime = Time.time;
         // reset agent
         lastCheckpoint = -1;
         agentDirection = 0;
         agentScore = 0;
+        spikesCleared = 0;
+        obstacleContactTimer = 0f;
+        stillTimer = 0f;
+        baseBehaviour.ResetLives();
+
+        isOnSpike = false;
+        wasOverSpike = false;
         didJump = false;
-        isDead = false;
 
         transform.position = startPosition;
         lastXPosition = transform.position.x;
@@ -178,13 +196,11 @@ public class AgentBehaviour : Agent {
         bool isJumping;
 
         if(jumpInput == 1) {
-            // encourage the agent to only jump when necessary
             isJumping = true;
         }
         else {
             isJumping = false;
         }
-
 
         // handle jumping
         if(isJumping && !didJump) {
@@ -202,19 +218,16 @@ public class AgentBehaviour : Agent {
         }
 
         // rewards and penalties
-        //penalise agent by a small amount to promote faster decision making
-        AddReward(timePenalty);
 
         // penalise the agent for moving backwards
         float currentX = transform.position.x;
-        if(currentX < lastXPosition) {
-            float distBackTracked = lastXPosition - currentX;
-            AddReward(backwardPenalty * distBackTracked);
+        if(currentX < lastXPosition - 0.1f) {
+            AddReward(backwardPenalty * (lastXPosition - currentX));
         }
 
-        // reward agent for large forward moveement
-        if(agentDirection > 0.1) {
-            AddReward(movementReward);
+        // reward agent for forward movement
+        if(currentX > lastXPosition + 0.1f) {
+            AddReward(movementReward * (currentX - lastXPosition));
         }
     }
 
@@ -227,25 +240,40 @@ public class AgentBehaviour : Agent {
         float moveInput = Input.GetAxis("Horizontal");
         continuousActions[ 0 ] = moveInput;
 
-        if(Input.GetKeyDown(KeyCode.Space)) {
-            Debug.Log("jumping");
-
-            discreteActions[ 0 ] = 1;
-        }
-
         bool isJumpPressed = Input.GetKey(KeyCode.Space);
         discreteActions[ 0 ] = isJumpPressed ? 1 : 0;
     }
 
     private void CheckGroundBelow() {
+        // raycast down to see what's below the agent
         RaycastHit2D hit = Physics2D.Raycast(transform.position, Vector2.down, 1.5f);
         bool isOverSpike = hit.collider != null && hit.collider.CompareTag("Obstacle");
 
-        // Detect transition from over spike to not over spike
+        // y position the raycast hit the spike
+        float spikeHeight = hit.point.y;
+        
+        // reward agent for successfully jumping over the spikes below 
         if(wasOverSpike && !isOverSpike && !baseBehaviour.IsGrounded) {
-            // Agent was over spike and now is not, while in air = successful jump
-            AddReward(successfulJumpReward);
-            Debug.Log("successful jump");
+            spikesCleared++;
+
+            // height above spike
+            float heightAboveSpike = transform.position.y - spikeHeight;
+            Debug.Log("height over spike: " + heightAboveSpike);
+
+            if(heightAboveSpike > 0.8) {
+                AddReward(successfulJumpReward * jumpBonus);
+                Debug.Log("very successful jump");
+            }
+            else {
+                AddReward(successfulJumpReward);
+                Debug.Log("successful jump");
+            }
+
+            // reward agent for jumping over multiple spikes 
+            if(spikesCleared >= 2) {
+                float bonusReward = obstacleBonusClear * spikesCleared;
+                AddReward(bonusReward);
+            }
         }
 
         wasOverSpike = isOverSpike;
@@ -261,19 +289,13 @@ public class AgentBehaviour : Agent {
     }
 
     void OnAgentDeath() {
-        isDead = true;
         Debug.Log("Agent died");
         AddReward(deathPenalty);
         EndEpisode();
     }
-    void OnFallOffMap() {
-        isDead = true;
-        Debug.Log("agent fell off map");
-        AddReward(fallPenalty);
-        EndEpisode();
-    }
 
     public void ReachCheckpoint(int checkpointNum) {
+        // reward agent for reaching checkpoint
         if(checkpointNum > lastCheckpoint) {
             float reward = checkpointReward + (checkpointNum * 0.5f);
             AddReward(reward);
@@ -296,13 +318,12 @@ public class AgentBehaviour : Agent {
     void OnCollisionEnter2D(Collision2D collision) {
         if(collision.gameObject.CompareTag("Obstacle")) {
             // penalise agent for touching spike
-            if(!baseBehaviour.IsInvincible) {
-                AddReward(obstaclePenalty);
-            }
-
             baseBehaviour.TakeDamage(1);
-            // start tracking time agent spends on spike
+            AddReward(obstaclePenalty);
+
             isOnSpike = true;
+            spikesCleared = 0;
+            // start tracking time agent spends on spike
             obstacleContactTimer = Time.time;
         }
     }

@@ -350,7 +350,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6106584630189183316, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
   m_PrefabInstance: {fileID: 5027526550854320121}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &649395182
+--- !u!114 &649395190
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -371,10 +371,10 @@ MonoBehaviour:
   m_RaysPerDirection: 4
   m_MaxRayDegrees: 180
   m_SphereCastRadius: 0.2
-  m_RayLength: 7
+  m_RayLength: 20
   m_RayLayerMask:
     serializedVersion: 2
-    m_Bits: 4294967291
+    m_Bits: 200
   m_ObservationStacks: 1
   m_AlternatingRayOrder: 1
   m_UseBatchedRaycasts: 0
@@ -757,7 +757,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1040818857}
   m_CullTransparentMesh: 1
---- !u!1001 &1047883872
+--- !u!1001 &1050551908
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -773,25 +773,13 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1640837040827443795, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1640837040827443795, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1640837040827443795, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -11.244278
+      value: -10.344852
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 17.609161
+      value: 17.460072
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalPosition.z
@@ -803,15 +791,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3557066469875422273, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -829,18 +817,6 @@ PrefabInstance:
       propertyPath: healthUI
       value: 
       objectReference: {fileID: 1903299028}
-    - target: {fileID: 4575938654119677405, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: jumpHeight
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 4575938654119677405, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: maxFallSpeed
-      value: 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 4575938654119677405, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-      propertyPath: FallSpeedMultiplier
-      value: 1.8
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -855,8 +831,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1159414858}
-  - component: {fileID: 1159414859}
   - component: {fileID: 1159414860}
+  - component: {fileID: 1159414861}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -879,44 +855,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1159414859
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1159414856}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abab09f05901c5440b7937bdce20e03a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GenTest
-  levelWidth: 100
-  levelHeight: 0
-  isTraining: 1
-  levelIntensity: 10
-  smoothness: 25.2
-  minSpikeThreshold: 0.5
-  maxSpikeThreshold: 0.9
-  maxSpikes: 3
-  coinChance: 0.1
-  intensityStep: 0.2
-  smoothnessStep: 0.4
-  minLevelIntensity: 10
-  maxLevelIntensity: 20
-  minSmoothness: 15
-  maxSmoothness: 40
-  allTiles: []
-  player: {fileID: 1714258404}
-  agent: {fileID: 649395167}
-  dirtTile: {fileID: 811403965030915091, guid: df9b7b9ce24667d4aa67218bb7ed596e, type: 3}
-  grassTile: {fileID: 1720533515600450162, guid: 54a935026c9ca4947b660409549fe155, type: 3}
-  spikeTile: {fileID: 484152729329601255, guid: e45f7653d2d8f134aa44ae018102eca3, type: 3}
-  coin: {fileID: 4095306913231887713, guid: bea7a952c4a1d6d44b5df6d2ce6092b5, type: 3}
-  startZone: {fileID: 837734670452964827, guid: 03834b9f4fc835a4d9db87ab56d7d4b5, type: 3}
-  checkpoint: {fileID: 2464191091756443227, guid: 6f0fef2945ded1e46a59108c6d341d00, type: 3}
-  greatCoin: {fileID: 1052248134940935083, guid: f17e475c0d4a94e4abc68c1c51e93aac, type: 3}
-  parent: {fileID: 1452547086}
 --- !u!114 &1159414860
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -930,6 +868,41 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   scoreNumText: {fileID: 1900155968}
+--- !u!114 &1159414861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1159414856}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4c23aa6e74676849a1d8008d92bdac4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelGeneratorTraining
+  levelWidth: 100
+  levelHeight: 5
+  levelIntensity: 10
+  smoothness: 25.5
+  minSpikeThreshold: 0.4
+  maxSpikeThreshold: 0.9
+  coinChance: 0.1
+  intensityStep: 0.2
+  smoothnessStep: 0.4
+  minLevelIntensity: 10
+  maxLevelIntensity: 20
+  minSmoothness: 15
+  maxSmoothness: 40
+  allTiles: []
+  agent: {fileID: 649395167}
+  dirtTile: {fileID: 811403965030915091, guid: df9b7b9ce24667d4aa67218bb7ed596e, type: 3}
+  grassTile: {fileID: 1720533515600450162, guid: 54a935026c9ca4947b660409549fe155, type: 3}
+  spikeTile: {fileID: 484152729329601255, guid: e45f7653d2d8f134aa44ae018102eca3, type: 3}
+  coin: {fileID: 4095306913231887713, guid: bea7a952c4a1d6d44b5df6d2ce6092b5, type: 3}
+  startZone: {fileID: 837734670452964827, guid: 03834b9f4fc835a4d9db87ab56d7d4b5, type: 3}
+  checkpoint: {fileID: 2464191091756443227, guid: 6f0fef2945ded1e46a59108c6d341d00, type: 3}
+  greatCoin: {fileID: 1052248134940935083, guid: f17e475c0d4a94e4abc68c1c51e93aac, type: 3}
+  parent: {fileID: 1452547086}
 --- !u!1 &1249036238
 GameObject:
   m_ObjectHideFlags: 0
@@ -1601,11 +1574,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!1 &1714258404 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1168322206157110558, guid: cabfb65b10c7c184f8a470900f164669, type: 3}
-  m_PrefabInstance: {fileID: 1047883872}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1900155966
 GameObject:
   m_ObjectHideFlags: 0
@@ -2012,6 +1980,10 @@ PrefabInstance:
       value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5560839850082242125, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
+      propertyPath: maxEpisodeTime
+      value: 240
+      objectReference: {fileID: 0}
+    - target: {fileID: 5560839850082242125, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
       propertyPath: startPosition.x
       value: -11
       objectReference: {fileID: 0}
@@ -2066,6 +2038,10 @@ PrefabInstance:
     - target: {fileID: 7925797408215323462, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
       propertyPath: m_Model
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7925797408215323462, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
+      propertyPath: m_BehaviorName
+      value: AgentBehaviour
       objectReference: {fileID: 0}
     - target: {fileID: 7925797408215323462, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
       propertyPath: m_BehaviorType
@@ -2137,7 +2113,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8490826387879901195, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 649395182}
+      addedObject: {fileID: 649395190}
   m_SourcePrefab: {fileID: 100100000, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
@@ -2147,9 +2123,9 @@ SceneRoots:
   - {fileID: 1298469824}
   - {fileID: 1702146905}
   - {fileID: 928049890}
-  - {fileID: 1047883872}
   - {fileID: 5027526550854320121}
   - {fileID: 1159414858}
   - {fileID: 1560410912}
   - {fileID: 1452547086}
   - {fileID: 495484096}
+  - {fileID: 1050551908}

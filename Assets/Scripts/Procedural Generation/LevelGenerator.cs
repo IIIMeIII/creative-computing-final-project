@@ -226,7 +226,7 @@ public class LevelGenerator : MonoBehaviour {
 
                 spikeCount = 0;
                 //Debug.Log("counter: " + spikeCount);
-               greatCoinPositions.Add(i);
+                greatCoinPositions.Add(i);
             }
         }
     }
@@ -259,5 +259,5 @@ public class LevelGenerator : MonoBehaviour {
         get {
             return levelHeight;
         }
-    } 
+    }
 }

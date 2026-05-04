@@ -117,13 +117,6 @@ public class BaseBehaviour : MonoBehaviour {
         Gizmos.DrawWireCube(groundCheckPos.position, groundCheckSize);
     }
 
-    // obstacle collision detection
-    void OnCollisionEnter2D(Collision2D collision) {
-        if(collision.gameObject.tag == "Obstacle") {
-            Debug.Log("you hit an obstacle: " + collision.gameObject.name);
-            TakeDamage(1);
-        }
-    }
 
     private void OnTriggerEnter2D(Collider2D collision) {
         IItem item = collision.gameObject.GetComponent<IItem>();
@@ -147,12 +140,15 @@ public class BaseBehaviour : MonoBehaviour {
             Die();
         }
     }
+    public virtual void ResetLives() {
+        currentLives = maxLives;
+        isInvincible = false;
+        invincibleDuration = 0f;
+        healthUI.SetLives(currentLives);
+    }
 
     // kill player/agent
     protected virtual void Die() {
-        // currently reload scene
-        SceneManager.LoadScene("test");
-
         if(OnDeath != null) {
             OnDeath.Invoke();
         }
