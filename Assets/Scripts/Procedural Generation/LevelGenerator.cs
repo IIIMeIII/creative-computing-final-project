@@ -5,7 +5,6 @@ public class LevelGenerator : MonoBehaviour {
     [Header("Level Settings")]
     [SerializeField] int levelWidth;
     [SerializeField] int levelHeight;
-    [SerializeField] bool isTraining = false;
 
     [SerializeField] float levelIntensity = 10f;
     [SerializeField] float smoothness = 25.5f;
@@ -13,7 +12,14 @@ public class LevelGenerator : MonoBehaviour {
     [SerializeField] float minSpikeThreshold;
     [SerializeField] float maxSpikeThreshold;
     [SerializeField] int maxSpikes = 4;
+
+    [Header("Required Objects")]
+    [SerializeField] List<GameObject> allTiles;
+    [SerializeField] List<GameObject> collectables;
+    [SerializeField] List<int> coinIndex;
     [SerializeField] float coinChance = 0.1f;
+    [SerializeField] float greatCoinChance = 0.05f;
+    [SerializeField] GameObject player, agent;
 
     [Header("Update values")]
     [SerializeField] float intensityStep = 0.2f;
@@ -22,10 +28,6 @@ public class LevelGenerator : MonoBehaviour {
     [SerializeField] float maxLevelIntensity = 20f;
     [SerializeField] float minSmoothness = 15f;
     [SerializeField] float maxSmoothness = 40f;
-
-    [Header("Required Objects")]
-    [SerializeField] List<GameObject> allTiles;
-    [SerializeField] GameObject player, agent;
     [SerializeField] GameObject dirtTile, grassTile, spikeTile, coin, startZone, checkpoint, greatCoin;
     [SerializeField] Transform parent;
 
@@ -36,13 +38,12 @@ public class LevelGenerator : MonoBehaviour {
     bool hasGenerated = false; // flag if the next chunk has been generated
 
     List<GameObject> oldTiles; // store previously generated tiles that need to be destroyed
-    List<int> greatCoinPositions = new List<int>(); // store previously generated tiles that need to be destroyed
-    Checkpoint checkpointScript;
-
 
     private void Awake() {
         seedValue = Random.Range(-100000000, 100000000);
     }
+    List<int> greatCoinPositions = new List<int>(); // store previously generated tiles that need to be destroyed
+    Checkpoint checkpointScript;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
@@ -175,22 +176,19 @@ public class LevelGenerator : MonoBehaviour {
             if(probability < coinChance) {
                 SpawnObject(coin, x, levelHeight + 4);
             }
-        }
-
-        if(isTraining) {
-            GameObject checkpointObject = Instantiate(checkpoint, new Vector2(startX + levelWidth, 0), Quaternion.identity);
-            // use string interpolation to substitute the chunk number to rename the checkpoint
-            checkpointObject.name = $"Checkpoint_{chunkNum}";
-
-            // set the index of the checkpoint
-            checkpointScript = checkpointObject.GetComponent<Checkpoint>();
-            if(checkpointScript != null) {
-                checkpointScript.checkpointIndex = chunkNum;
+            else if(probability < greatCoinChance) {
+                SpawnObject(greatCoin, x, levelHeight + 4);
             }
         }
 
-        if(isTraining) {
-            SpawnGreatCoin();
+        GameObject checkpointObject = Instantiate(checkpoint, new Vector2(startX + levelWidth, 0), Quaternion.identity);
+        // use string interpolation to substitute the chunk number to rename the checkpoint
+        checkpointObject.name = $"Checkpoint_{chunkNum}";
+
+        // set the index of the checkpoint
+        checkpointScript = checkpointObject.GetComponent<Checkpoint>();
+        if(checkpointScript != null) {
+            checkpointScript.checkpointIndex = chunkNum;
         }
     }
 
@@ -231,18 +229,6 @@ public class LevelGenerator : MonoBehaviour {
         }
     }
 
-    void SpawnGreatCoin() {
-        foreach(int i in greatCoinPositions) {
-            if(i < allTiles.Count) {
-                var (noise, height) = CalculateHeight(i);
-                float xPos = i;
-                float yPos = height + 1;
-
-                GameObject reward = Instantiate(greatCoin, new Vector2(xPos, yPos), Quaternion.identity);
-            }
-        }
-    }
-
     void SpawnObject(GameObject obj, int width, int height) {
         obj = Instantiate(obj, new Vector2(width, height), Quaternion.identity);
         obj.transform.parent = parent;
@@ -259,5 +245,5 @@ public class LevelGenerator : MonoBehaviour {
         get {
             return levelHeight;
         }
-    }
+    } 
 }
