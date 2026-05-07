@@ -92,12 +92,12 @@ public class LevelGeneratorTraining : MonoBehaviour {
         if(Mathf.Abs(currentEnableSpikes - enableSpikes) > 0.01f) {
             // only update if change is larger tha threshold
             enableSpikes = currentEnableSpikes;
-            Debug.Log($"maxConsecutiveSpikes updated to: {maxConsecutiveSpikes}");
+            Debug.Log($"enableSpikes updated to: {enableSpikes}");
         }
 
         if(currentMaxSpikes != maxConsecutiveSpikes) {
             maxConsecutiveSpikes = currentMaxSpikes;
-            Debug.Log($"enableSpikes updated to: {enableSpikes}");
+            Debug.Log($"maxConsecutiveSpikes updated to: {maxConsecutiveSpikes}");
         }
         // ============================================================================================================
 

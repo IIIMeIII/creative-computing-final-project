@@ -1,4 +1,5 @@
 
+using System.Collections.Generic;
 using Unity.MLAgents;
 using Unity.MLAgents.Actuators;
 using Unity.MLAgents.Sensors;
@@ -8,19 +9,20 @@ using UnityEngine;
 public class AgentBehaviour : Agent {
     [Header("Required Components")]
     [SerializeField] BaseBehaviour baseBehaviour; // base functions and variables
-    [SerializeField] LevelGeneratorTraining levelGenerator; // level generator variables
+    [SerializeField] LevelGenerator levelGenerator; // level generator variables
     [SerializeField] Rigidbody2D rb2D;
+    Animator animator;
 
     [Header("Agent Rewards & Penalties")]
     [Header("Movement")]
-    [SerializeField] float maxObstacleStandingTime = 3f;
-    [SerializeField] float maxStillTime = 3f;
+    [SerializeField] float maxObstacleStandingTime = 2f;
+    [SerializeField] float maxStillTime = 1.5f;
     [SerializeField] float stillThreshold = 0.1f;
-    [SerializeField] float movementReward = 0.05f;
+    [SerializeField] float movementReward = 0.02f;
     [SerializeField] float successfulJumpReward = 0.3f;
     [SerializeField] float jumpBonus = 1.2f;
     [SerializeField] float jumpPenalty = -0.002f;
-    [SerializeField] float hesitationPenalty = -0.05f;
+    [SerializeField] float hesitationPenalty = -0.08f;
     [SerializeField] float backwardPenalty = -0.03f;
 
     [Header("Obstacles & Collectables")]
@@ -28,18 +30,17 @@ public class AgentBehaviour : Agent {
     [SerializeField] float coinReward = 0.1f;
     [SerializeField] float obstacleBonusClear = 0.1f;
 
-    [SerializeField] float obstaclePenalty = -0.5f;
-    [SerializeField] float obstacleContactPenalty = -0.6f;
+    [SerializeField] float obstaclePenalty = -0.75f;
+    [SerializeField] float obstacleContactPenalty = -0.8f;
 
     [Header("Death")]
-    [SerializeField] float deathPenalty = -3f;
+    [SerializeField] float deathPenalty = -5f;
 
     [Header("Other")]
     [SerializeField] Vector2 startPosition;
     [SerializeField] float maxEpisodeTime = 90; // max length of an episode in seconds
 
     int lastCheckpoint = -1;
-    int agentScore = 0;
 
     float agentDirection;
     float maxCheckpointDistance;
@@ -53,12 +54,16 @@ public class AgentBehaviour : Agent {
     bool isOnSpike = false;
     bool didJump = false;
 
+    private Dictionary<int, GameObject> cachedCheckpoints = new Dictionary<int, GameObject>();
+
     new void Awake() {
         base.Awake();
         baseBehaviour = GetComponent<BaseBehaviour>();
         rb2D = GetComponent<Rigidbody2D>();
         // find level generator script on existing game object (in this case "Manager")
-        levelGenerator = FindFirstObjectByType<LevelGeneratorTraining>();
+        levelGenerator = FindFirstObjectByType<LevelGenerator>(FindObjectsInactive.Include);
+        animator = GetComponent<Animator>();
+        CacheAllCheckpoints();
 
         maxCheckpointDistance = levelGenerator.LevelWidth;
     }
@@ -89,6 +94,9 @@ public class AgentBehaviour : Agent {
             Debug.Log("episode ended due to step limit.");
             EndEpisode();
         }
+
+        animator.SetFloat("yVelocity", rb2D.linearVelocityY);
+        animator.SetFloat("magnitude", rb2D.linearVelocity.magnitude);
     }
 
     new void OnEnable() {
@@ -114,7 +122,6 @@ public class AgentBehaviour : Agent {
         // reset agent
         lastCheckpoint = -1;
         agentDirection = 0;
-        agentScore = 0;
         spikesCleared = 0;
         obstacleContactTimer = 0f;
         stillTimer = 0f;
@@ -130,6 +137,11 @@ public class AgentBehaviour : Agent {
         if(baseBehaviour != null) {
             baseBehaviour.MoveInput(0f);
         }
+    }
+
+
+    void Start() {
+        CacheAllCheckpoints();
     }
 
     public override void CollectObservations(VectorSensor sensor) {
@@ -159,6 +171,8 @@ public class AgentBehaviour : Agent {
         }
         else {
             // fallback values if LevelGenerator is null
+            Debug.LogWarning($"LevelWidth was {levelGenerator.LevelWidth}, using fallback observation");
+
             sensor.AddObservation(0f);
             sensor.AddObservation(0f);
         }
@@ -168,8 +182,15 @@ public class AgentBehaviour : Agent {
         sensor.AddObservation(rb2D.linearVelocity.y / baseBehaviour.JumpHeight);
 
         // normalised distance to checkpoint
-        float normalisedDistance = Mathf.Clamp(GetDistanceToCheckpoint() / levelGenerator.LevelWidth, 0f, 1f);
-        sensor.AddObservation(normalisedDistance);
+        if(levelGenerator.LevelWidth > 0) {
+            float normalisedDistance = Mathf.Clamp(GetDistanceToCheckpoint() / levelGenerator.LevelWidth, 0f, 1f);
+            sensor.AddObservation(normalisedDistance);
+        }
+        else {
+            // if levelWidth is zero
+            sensor.AddObservation(0f);
+            Debug.LogWarning($"LevelWidth was {levelGenerator.LevelWidth}, using fallback observation");
+        }
 
         // normalised jumps remaining
         sensor.AddObservation(baseBehaviour.JumpsRemaining / baseBehaviour.MaxJumps);
@@ -207,7 +228,7 @@ public class AgentBehaviour : Agent {
             // hold input (long jump)
             baseBehaviour.JumpInput(true);
             didJump = true;
-
+            animator.SetTrigger("jump");
             // encourage the agent to only jump when necessary
             AddReward(jumpPenalty);
         }
@@ -215,6 +236,7 @@ public class AgentBehaviour : Agent {
             // tap input (short jump)
             baseBehaviour.JumpInput(false);
             didJump = false;
+            animator.SetTrigger("jump");
         }
 
         // rewards and penalties
@@ -251,7 +273,7 @@ public class AgentBehaviour : Agent {
 
         // y position the raycast hit the spike
         float spikeHeight = hit.point.y;
-        
+
         // reward agent for successfully jumping over the spikes below 
         if(wasOverSpike && !isOverSpike && !baseBehaviour.IsGrounded) {
             spikesCleared++;
@@ -279,13 +301,12 @@ public class AgentBehaviour : Agent {
         wasOverSpike = isOverSpike;
     }
 
-    void OnCoinCollected(int amount) {
-        agentScore += amount;
-        Debug.Log("agent's score: " + agentScore);
-
-        // reward agent for collecting coins
-        float reward = amount * coinReward;
-        AddReward(reward);
+    void OnCoinCollected(int amount, GameObject collector) {
+        if(collector == gameObject) {
+            // reward agent for collecting coins
+            float reward = amount * coinReward;
+            AddReward(reward);
+        }
     }
 
     void OnAgentDeath() {
@@ -305,13 +326,29 @@ public class AgentBehaviour : Agent {
         }
     }
 
-    float GetDistanceToCheckpoint() {
-        GameObject nextCheckpoint = GameObject.Find($"Checkpoint_{lastCheckpoint + 1}");
-
-        if(nextCheckpoint != null && nextCheckpoint.activeInHierarchy) {
-            return Vector2.Distance(transform.position, nextCheckpoint.transform.position);
+    void CacheAllCheckpoints() {
+        cachedCheckpoints.Clear();
+        GameObject[] allCheckpoints = GameObject.FindGameObjectsWithTag("Checkpoint");
+        foreach(GameObject cp in allCheckpoints) {
+            Checkpoint script = cp.GetComponent<Checkpoint>();
+            if(script != null && cp.activeInHierarchy) {
+                cachedCheckpoints[ script.checkpointIndex ] = cp;
+            }
         }
 
+    }
+    float GetDistanceToCheckpoint() {
+        // delay if the scene hasn't been loaded
+        if(!gameObject.scene.isLoaded || Time.frameCount < 5) {
+            return maxCheckpointDistance;
+        }
+
+        if(cachedCheckpoints.TryGetValue(lastCheckpoint + 1, out GameObject nextCheckpoint)) {
+            if(nextCheckpoint != null && nextCheckpoint.activeInHierarchy) {
+                return Vector2.Distance(transform.position, nextCheckpoint.transform.position);
+            }
+
+        }
         return maxCheckpointDistance;
     }
 

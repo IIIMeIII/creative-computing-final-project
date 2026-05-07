@@ -10,6 +10,7 @@ TagManager:
   - Ground
   - RewardZone
   - Collectable
+  - Agent
   layers:
   - Default
   - TransparentFX

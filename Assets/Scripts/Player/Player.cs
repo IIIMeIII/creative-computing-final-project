@@ -1,23 +1,18 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
 
 public class Player : BaseBehaviour {
-    int score = 0;
+    Vector2 startPosition = new Vector2(-10, 17);
+    Animator animator;
 
-    void OnEnable() {
-        // player listens for event
-        Coin.OnCoinCollect += OnCoinCollected;
+    void Awake() {
+        animator = GetComponent<Animator>();
     }
 
-    void OnDisable() {
-        // player stop listening for event
-        Coin.OnCoinCollect -= OnCoinCollected;
-    }
-
-    void OnCoinCollected(int amount) {
-        score += amount;
-        Debug.Log("player's score: " + score);
+    new void Update() {
+        base.Update();
+        animator.SetFloat("yVelocity", rb2D.linearVelocityY);
+        animator.SetFloat("magnitude", rb2D.linearVelocity.magnitude);
     }
 
     public void Move(InputAction.CallbackContext context) {
@@ -27,9 +22,11 @@ public class Player : BaseBehaviour {
     public void Jump(InputAction.CallbackContext context) {
         if(context.performed) {
             JumpInput(true);
+            animator.SetTrigger("jump");
         }
         else if(context.canceled) {
             JumpInput(false);
+            animator.SetTrigger("jump");
         }
     }
 
@@ -38,12 +35,16 @@ public class Player : BaseBehaviour {
         if(collision.gameObject.tag == "Obstacle") {
             Debug.Log("you hit an obstacle: " + collision.gameObject.name);
             TakeDamage(1);
+
+            if(!IsInvincible) {
+                SoundEffectManager.Play("PlayerHit");
+            }
         }
     }
 
     protected override void Die() {
-        // currently reload scene
-        var scene = SceneManager.GetActiveScene();
-        SceneManager.LoadScene(scene.name);
+        // put player back to the start
+        transform.position = startPosition;
+        ResetLives();
     }
 }

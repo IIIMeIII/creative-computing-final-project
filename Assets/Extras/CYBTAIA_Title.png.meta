@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: b0eb251aee6ce8f47a48454fe2223f28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2197662277013245830
+    second: CYBTAIA_Title_0
+  - first:
+      213: -8103965977631430842
+    second: CYBTAIA_Title_1
+  - first:
+      213: 8371011640443367451
+    second: CYBTAIA_Title_2
+  - first:
+      213: -4040416388050004832
+    second: CYBTAIA_Title_3
+  - first:
+      213: 600557479631868094
+    second: CYBTAIA_Title_4
+  - first:
+      213: 3706935985398415124
+    second: CYBTAIA_Title_5
+  - first:
+      213: 2493559269821596513
+    second: CYBTAIA_Title_6
+  - first:
+      213: -3892796204469352812
+    second: CYBTAIA_Title_7
+  - first:
+      213: -747748364420483520
+    second: CYBTAIA_Title_8
+  - first:
+      213: -2668775835577471618
+    second: CYBTAIA_Title_9
+  - first:
+      213: 3523090702149554327
+    second: CYBTAIA_Title_10
+  - first:
+      213: 2913844872796097231
+    second: CYBTAIA_Title_11
+  - first:
+      213: 957880774242595184
+    second: CYBTAIA_Title_12
+  - first:
+      213: 548162656683689729
+    second: CYBTAIA_Title_13
+  - first:
+      213: -5385086205730841635
+    second: CYBTAIA_Title_14
+  - first:
+      213: 6009278675931767521
+    second: CYBTAIA_Title_15
+  - first:
+      213: 4542286297422203309
+    second: CYBTAIA_Title_16
+  - first:
+      213: 2714852388366612958
+    second: CYBTAIA_Title_17
+  - first:
+      213: 633921511566215272
+    second: CYBTAIA_Title_18
+  - first:
+      213: 128091392404768380
+    second: CYBTAIA_Title_19
+  - first:
+      213: 352563171726695002
+    second: CYBTAIA_Title_20
+  - first:
+      213: 7798814066211523426
+    second: CYBTAIA_Title_21
+  - first:
+      213: -5267628803533450341
+    second: CYBTAIA_Title_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CYBTAIA_Title_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 383
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f86ad723aaf7e10800000000000000
+      internalID: 2197662277013245830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 383
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6476d6741ede88f80800000000000000
+      internalID: -8103965977631430842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 383
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1079474cbecb2470800000000000000
+      internalID: 8371011640443367451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_3
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 383
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4dc9db3be8de7c0800000000000000
+      internalID: -4040416388050004832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_4
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 383
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb059a888db955800800000000000000
+      internalID: 600557479631868094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_5
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 383
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ff8c673aea17330800000000000000
+      internalID: 3706935985398415124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_6
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 383
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1634918c1f6ea9220800000000000000
+      internalID: 2493559269821596513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_7
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 383
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4968d991a720af9c0800000000000000
+      internalID: -3892796204469352812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_8
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 383
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046765503d67f95f0800000000000000
+      internalID: -747748364420483520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_9
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 383
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d224f648a96fad0800000000000000
+      internalID: -2668775835577471618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 301
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7901b15d35884e030800000000000000
+      internalID: 3523090702149554327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_11
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 301
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaca9d397e007820800000000000000
+      internalID: 2913844872796097231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_12
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 301
+        width: 13
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071f7e53d731b4d00800000000000000
+      internalID: 957880774242595184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_13
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 301
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10704ce28077b9700800000000000000
+      internalID: 548162656683689729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_14
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 221
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb9e8690a45445b0800000000000000
+      internalID: -5385086205730841635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_15
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 221
+        width: 13
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e22e330e1f356350800000000000000
+      internalID: 6009278675931767521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_16
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 221
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da989f94251790f30800000000000000
+      internalID: 4542286297422203309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_17
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 221
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed976320dd71da520800000000000000
+      internalID: 2714852388366612958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_18
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 221
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868026091442cc800800000000000000
+      internalID: 633921511566215272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_19
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 221
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c764217517217c100800000000000000
+      internalID: 128091392404768380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_20
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 221
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a97a3365e84e400800000000000000
+      internalID: 352563171726695002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_21
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 231
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b8bd5c214fa3c60800000000000000
+      internalID: 7798814066211523426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CYBTAIA_Title_22
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 221
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93d5c4238f95e6b0800000000000000
+      internalID: -5267628803533450341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CYBTAIA_Title_0: 2197662277013245830
+      CYBTAIA_Title_1: -8103965977631430842
+      CYBTAIA_Title_10: 3523090702149554327
+      CYBTAIA_Title_11: 2913844872796097231
+      CYBTAIA_Title_12: 957880774242595184
+      CYBTAIA_Title_13: 548162656683689729
+      CYBTAIA_Title_14: -5385086205730841635
+      CYBTAIA_Title_15: 6009278675931767521
+      CYBTAIA_Title_16: 4542286297422203309
+      CYBTAIA_Title_17: 2714852388366612958
+      CYBTAIA_Title_18: 633921511566215272
+      CYBTAIA_Title_19: 128091392404768380
+      CYBTAIA_Title_2: 8371011640443367451
+      CYBTAIA_Title_20: 352563171726695002
+      CYBTAIA_Title_21: 7798814066211523426
+      CYBTAIA_Title_22: -5267628803533450341
+      CYBTAIA_Title_3: -4040416388050004832
+      CYBTAIA_Title_4: 600557479631868094
+      CYBTAIA_Title_5: 3706935985398415124
+      CYBTAIA_Title_6: 2493559269821596513
+      CYBTAIA_Title_7: -3892796204469352812
+      CYBTAIA_Title_8: -747748364420483520
+      CYBTAIA_Title_9: -2668775835577471618
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

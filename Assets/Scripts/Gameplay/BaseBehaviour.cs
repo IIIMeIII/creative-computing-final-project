@@ -5,11 +5,13 @@ using UnityEngine.SceneManagement;
 
 public class BaseBehaviour : MonoBehaviour {
     [SerializeField] protected Rigidbody2D rb2D;
+
     [Header("Movement")]
     [SerializeField] protected float moveSpeed = 5.0f;
     protected float horizontalMovement;
+    bool isFacingRight = true;
 
-    [Header("Jumping")]
+    [ Header("Jumping")]
     [SerializeField] protected float jumpHeight = 5f;
     [SerializeField] protected int maxJumps = 2;
     protected int jumpsRemaining;
@@ -28,7 +30,7 @@ public class BaseBehaviour : MonoBehaviour {
 
     [Header("Lives and Health management")]
     [SerializeField] int maxLives = 3;
-    int currentLives;
+    protected int currentLives;
 
     [SerializeField] float invincibleDuration = 2f;
     bool isInvincible = false;
@@ -57,6 +59,7 @@ public class BaseBehaviour : MonoBehaviour {
         GroundCheck();
         Gravity();
         //Debug.Log(jumpsRemaining);
+        Flip();
     }
 
     public virtual void MoveInput(float movementValue) {
@@ -75,6 +78,7 @@ public class BaseBehaviour : MonoBehaviour {
 
                 jumpsRemaining--;
                 isJumping = true;
+
             }
             else if(!isPerformed && isJumping) {
                 // tap: half jump height
@@ -102,6 +106,15 @@ public class BaseBehaviour : MonoBehaviour {
         }
     }
 
+    protected virtual void Flip() {
+        if(isFacingRight && horizontalMovement < 0  || !isFacingRight && horizontalMovement > 0) {
+            isFacingRight = !isFacingRight;
+            Vector3 ls = transform.localScale;
+            ls.x *= -1f;
+            transform.localScale = ls;
+        }
+    }
+
     protected virtual void GroundCheck() {
         // if the groundCheck box is overlapping the groundLayer
         if(Physics2D.OverlapBox(groundCheckPos.position, groundCheckSize, 0, groundLayer)) {
@@ -121,7 +134,7 @@ public class BaseBehaviour : MonoBehaviour {
     private void OnTriggerEnter2D(Collider2D collision) {
         IItem item = collision.gameObject.GetComponent<IItem>();
         if(item != null) {
-            item.Collect();
+            item.Collect(gameObject);
         }
     }
 

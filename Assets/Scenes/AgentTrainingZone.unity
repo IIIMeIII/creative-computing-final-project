@@ -518,7 +518,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8db663c85d231524bba31d7f1065def3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  scoreNumText: {fileID: 1900155968}
+  playerScoreNumText: {fileID: 0}
+  agentScoreNumText: {fileID: 0}
+  playerDistanceNumText: {fileID: 0}
+  playerBestDistanceNumText: {fileID: 0}
 --- !u!114 &1159414861
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1161,17 +1164,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!114 &1900155968 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8326087870807577817, guid: cf9e64e77b3cddc41841c6f6df6045f2, type: 3}
-  m_PrefabInstance: {fileID: 1163253883460807375}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!114 &1903299028 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 9177626031683975643, guid: cf9e64e77b3cddc41841c6f6df6045f2, type: 3}
@@ -1551,6 +1543,14 @@ PrefabInstance:
       propertyPath: healthUI
       value: 
       objectReference: {fileID: 1903299028}
+    - target: {fileID: 3285394847247366842, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
+      propertyPath: levelGenerator
+      value: 
+      objectReference: {fileID: 1159414861}
+    - target: {fileID: 3525441310656143331, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
+      propertyPath: m_Model
+      value: 
+      objectReference: {fileID: 5022602860645237092, guid: da1cc7d5c01f8434d95c924e7b1bbdff, type: 3}
     - target: {fileID: 5711987130981405029, guid: 6e414e7b25d52f54785e6ac47049bf5a, type: 3}
       propertyPath: m_Name
       value: Agent
