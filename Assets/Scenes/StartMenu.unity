@@ -644,6 +644,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MusicManager
       objectReference: {fileID: 0}
+    - target: {fileID: 1770412310308089805, guid: 5a36e94d8a0b9e847b2a197b39439754, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5834827751584100381, guid: 5a36e94d8a0b9e847b2a197b39439754, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

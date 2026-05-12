@@ -74,6 +74,10 @@ public class UIManager : MonoBehaviour {
         SceneManager.LoadScene(currentScene.name, LoadSceneMode.Single);
     }
 
+    public void StartMenu() {
+        SceneManager.LoadScene("StartMenu");
+    }
+
     void IncreaseScore(int amount, GameObject collector) {
         if(collector.CompareTag("Player")) {
             playerScore += amount;
