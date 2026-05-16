@@ -1,11 +1,14 @@
-# Final Project Prototype README
+# Can You Beat This AI Agent? README
 
 ## About
 
-This is the prototype for Creative Computing Final Project. There is a player with basic controls in an environment. The player is able to select tiles on a UI element and place them into the scene.
+Can You Beat This AI Agent is a 2D endless runner game where the player competes against an agent trained by myself using Unity ML-Agents. 
+The objective is to travel as far as possible in 2 minutes while collecting coins and avoiding spikes. 
+At the end of this duration, the distance the player travelled and the amount of coins they collected are summed to produce their final score. 
+This is then displayed to the player alongside the agent’s final score.
 
 ## Installation
-To use this project you must have **Unity 6.3 LTS (6000.3.4f1)**. You will also need a Unity account.
+To see the code for this project you must have **Unity 6.3 LTS (6000.3.4f1)**. You will also need a Unity account.
 
 **Where to download:**
 [Unity Engine Download](https://unity.com/download)
@@ -22,6 +25,7 @@ After you have cloned this repository, you can add the project from your local s
 
 You will then be able to open this project in your Unity editor.
 
-## Known issues
+# Builds
+You can also play the game as an application (there is currently only a build for Windows OS):
 
-There is currently nothing visible in the scene due to the palette being blank after dowloading this project from GitLab. I also experience this problem after downloading it to another device from the Unity Cloud. On my desktop, where I have been developing and will continue to develop this project, the palette containing all the tiles are **not invisible**. The package for the text on all the buttons has not been added to the repository. To import this package, open the project then go to: **Window > TextMeshPro > Import TMP Essential Resources** in the Unity editor. This package will be added to the repository later.
+[Can You Beat This AI Agent? apps](https://goldsmithscollege-my.sharepoint.com/:u:/g/personal/tclar001_campus_goldsmiths_ac_uk/IQCWFf8fNBK-QqgR4P6NN2DFAf91WXnrhIr4jOpNvidU-QI?e=wfnfdG)
