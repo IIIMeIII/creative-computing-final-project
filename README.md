@@ -8,7 +8,7 @@ At the end of this duration, the distance the player travelled and the amount of
 This is then displayed to the player alongside the agent’s final score.
 
 ## Installation
-To see the code for this project you must have **Unity 6.3 LTS (6000.3.4f1)**. You will also need a Unity account.
+To see the code for this project you must have **Unity 6.3 LTS (6000.3.4f1)**. You will also need a Unity account. If you want to view the code outside of the Unity editor, you will need a separate code editor of your choice.
 
 **Where to download:**
 [Unity Engine Download](https://unity.com/download)
@@ -28,4 +28,4 @@ You will then be able to open this project in your Unity editor.
 # Builds
 You can also play the game as an application (there is currently only a build for Windows OS):
 
-[Can You Beat This AI Agent? apps](https://goldsmithscollege-my.sharepoint.com/:u:/g/personal/tclar001_campus_goldsmiths_ac_uk/IQCWFf8fNBK-QqgR4P6NN2DFAf91WXnrhIr4jOpNvidU-QI?e=wfnfdG)
+[Can You Beat This AI Agent? apps](https://drive.proton.me/urls/BQDXKJN5V4#1Omww4Qi9eh5)
